@@ -5,14 +5,19 @@
 Version 1.1.0, December 14, 2026: the Lean 4 sources (unchanged since version 1.0.0) and the
 preprint that describes them, in `paper/`.
 
-**Zenodo:** [10.5281/zenodo.25206946](https://doi.org/10.5281/zenodo.25206946) (version 1.0.0; all versions [10.5281/zenodo.25206945](https://doi.org/10.5281/zenodo.25206945)). The record holds
-`README.md` and a zip that is `git archive` of commit [`260adcb6bb9e`](https://github.com/LeonardoArzeno/lichtman-bilinear-shift2-lean4/tree/260adcb6bb9e37b30859e2a9d97b5730008cf850)
-of this repository.
+**Zenodo:** all versions [10.5281/zenodo.25206945](https://doi.org/10.5281/zenodo.25206945).
 
-| Zenodo file | Size (bytes) | md5 |
+| Version | DOI | Files |
 | --- | --- | --- |
-| `Lean4_sources_h1_lichtman_v1.0.0.zip` | 912919 | `7a953761cea40c7ef478ae99ba3dadc5` |
-| `README.md` | 7961 | `1725c5699c3b36e5159d66c579460106` |
+| 1.1.0 | [10.5281/zenodo.25208020](https://doi.org/10.5281/zenodo.25208020) | the preprint, PDF and LaTeX source (the files of `paper/` at commit [`cecb2299c147`](https://github.com/LeonardoArzeno/lichtman-bilinear-shift2-lean4/tree/cecb2299c1478f3652d548fcd6632acddca9aadb)), and the zip of version 1.0.0 |
+| 1.0.0 | [10.5281/zenodo.25206946](https://doi.org/10.5281/zenodo.25206946) | `README.md` and a zip that is `git archive` of commit [`260adcb6bb9e`](https://github.com/LeonardoArzeno/lichtman-bilinear-shift2-lean4/tree/260adcb6bb9e37b30859e2a9d97b5730008cf850) of this repository |
+
+| Zenodo file | Size (bytes) | md5 | Versions |
+| --- | --- | --- | --- |
+| `Lichtman_Bilinear_Shift2_Lean4.pdf` | 653183 | `8ab3307f341588a79b32f234e060ddd0` | 1.1.0 |
+| `Lichtman_Bilinear_Shift2_Lean4.tex` | 37991 | `adc254b36e53d9d9299964fb46534751` | 1.1.0 |
+| `Lean4_sources_h1_lichtman_v1.0.0.zip` | 912919 | `7a953761cea40c7ef478ae99ba3dadc5` | 1.0.0 and 1.1.0 |
+| `README.md` | 7961 | `1725c5699c3b36e5159d66c579460106` | 1.0.0 |
 
 This development continues
 [The Leak Bound for the Twin-Prime Sum in Lean 4](https://doi.org/10.5281/zenodo.25150768)
