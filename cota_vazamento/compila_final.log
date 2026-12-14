@@ -1,0 +1,473 @@
+=== VazamentoBase
+'CotaDoVazamento.vaughan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.gV_extrai' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.abs_gV_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.bonferroni' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.569s
+user	0m3.823s
+sys	0m1.417s
+rc=0
+=== VazamentoRamare
+'CotaDoVazamento.ramare_bom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.ramare_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.soma_padroes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.ativo_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.passivo_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.559s
+user	0m5.975s
+sys	0m1.491s
+rc=0
+=== Contagens
+'CotaDoVazamento.card_dvd_mul_add_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.soma_tau_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.soma_inv_quad_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.201s
+user	0m5.665s
+sys	0m1.308s
+rc=0
+=== VazamentoBilinear
+'CotaDoVazamento.troca_ramare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.particao_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.caixa_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.970s
+user	0m6.852s
+sys	0m1.224s
+rc=0
+=== VazamentoTipoII
+'CotaDoVazamento.conv_dupla' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.subdiv_peca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.conta_pares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.troca_padrao' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.153s
+user	0m4.428s
+sys	0m1.427s
+rc=0
+=== VazamentoTipoIIGlobal
+
+real	0m7.499s
+user	0m14.294s
+sys	0m1.607s
+rc=0
+=== VazamentoTipoIIFinal
+'CotaDoVazamento.peca_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.TII_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.tipoII_padrao' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.909s
+user	0m4.857s
+sys	0m1.367s
+rc=0
+=== VazamentoTipoIBase
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoTipoIBase.lean:202:26: warning: This simp argument is unused:
+  hd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoTipoIBase.lean:214:26: warning: This simp argument is unused:
+  hd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CotaDoVazamento.aplica_BV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.classe_unica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.bonf_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.esymm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.crivo_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.031s
+user	0m4.018s
+sys	0m1.430s
+rc=0
+=== VazamentoTipoI
+'CotaDoVazamento.TI_bonf1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.TI_bonf2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.linha_BV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.TI_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m10.332s
+user	0m12.344s
+sys	0m1.441s
+rc=0
+=== VazamentoExcepcional
+'CotaDoVazamento.psi_bloco' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.crivo_superior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.alternada_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.soma_inv_Pint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.prod_PS_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.exc_reduz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.exc_par' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.812s
+user	0m7.998s
+sys	0m1.501s
+rc=0
+=== VazamentoTipoIRestos
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoTipoIRestos.lean:31:38: warning: Variable name `hP` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hP
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoTipoIRestos.lean:48:42: warning: Variable name `hP` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hP
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CotaDoVazamento.resto1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.resto2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.408s
+user	0m8.017s
+sys	0m1.608s
+rc=0
+=== VazamentoTipoIForma
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoTipoIForma.lean:23:57: warning: Variable name `hHB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hHB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoTipoIForma.lean:83:16: warning: Variable name `m` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _m
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoTipoIForma.lean:83:38: warning: Variable name `m'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _m'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoTipoIForma.lean:83:68: warning: Variable name `m'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _m'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoTipoIForma.lean:84:9: warning: Variable name `m` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _m
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CotaDoVazamento.padrao_expande' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.aVLe_Rz_par' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.conv_Rz_soma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.conv_LogZ_soma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.abel_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.943s
+user	0m3.472s
+sys	0m1.527s
+rc=0
+=== VazamentoBloco
+'CotaDoVazamento.TI_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.soma_inv_Pint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.card_nao_tipico' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.803s
+user	0m3.103s
+sys	0m1.362s
+rc=0
+=== VazamentoDecomp
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoDecomp.lean:66:13: warning: `ArithmeticFunction.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {β : outParam (Type u_3)} {inst : FunLike F α β} {inst_1 : Add β}
+    {inst_2 : Add F} [self : IsAddApply F] (f g : F) (x : α), (f + g) x = f x + g x
+instead of
+  ∀ {R : Type u_1} [inst : AddMonoid R] {f g : ArithmeticFunction R} {n : ℕ}, (f + g) n = f n + g n
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoDecomp.lean:66:59: warning: `ArithmeticFunction.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {β : outParam (Type u_3)} {inst : FunLike F α β} {inst_1 : Neg β}
+    {inst_2 : Neg F} [self : IsNegApply F] (f : F) (x : α), (-f) x = -f x
+instead of
+  ∀ {R : Type u_1} [inst : NegZeroClass R] {f : ArithmeticFunction R} {n : ℕ}, (-f) n = -f n
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+'CotaDoVazamento.bloco_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.cota_np' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.749s
+user	0m3.170s
+sys	0m1.379s
+rc=0
+=== VazamentoExcTotal
+'CotaDoVazamento.soma_x_PS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.exc_bv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.exc_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.exc_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m9.110s
+user	0m10.181s
+sys	0m1.486s
+rc=0
+=== VazamentoTipoIBloco
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoTipoIBloco.lean:263:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoTipoIBloco.lean:297:41: warning: Variable name `hW` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hW
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoTipoIBloco.lean:313:39: warning: Variable name `hW` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hW
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CotaDoVazamento.TI_unif' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.TI_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.abs_aVLamLe_le'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.abs_aV_log_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.TI_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.TI_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m5.900s
+user	0m7.716s
+sys	0m1.556s
+rc=0
+=== VazamentoTipoIIBloco
+'CotaDoVazamento.J0_lema' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.p2_termo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.TII_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m5.398s
+user	0m6.121s
+sys	0m1.343s
+rc=0
+=== VazamentoBlocoCota
+'CotaDoVazamento.bloco_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m7.084s
+user	0m5.882s
+sys	0m1.417s
+rc=0
+=== VazamentoAssint
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoAssint.lean:59:20: warning: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoAssint.lean:82:20: warning: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CotaDoVazamento.K1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.K2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.K3' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.649s
+user	0m2.982s
+sys	0m1.458s
+rc=0
+=== VazamentoParametros
+'CotaDoVazamento.soma_Pz_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.G1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.G2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.G3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.G4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.269s
+user	0m4.340s
+sys	0m1.558s
+rc=0
+=== VazamentoParamFatos
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoParamFatos.lean:155:22: warning: Variable name `hu` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CotaDoVazamento.two_pow_t1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.nT_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.delta_M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.delta_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.P_le_t0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.352s
+user	0m6.352s
+sys	0m1.547s
+rc=0
+=== VazamentoParamFatos2
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoParamFatos2.lean:65:34: warning: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CotaDoVazamento.two_pow_B_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.primos_medios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.fat_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.jmax_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.card_J0_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.023s
+user	0m5.945s
+sys	0m1.566s
+rc=0
+=== VazamentoNiveis
+'CotaDoVazamento.nivel_TI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.nivel_BV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.atom_NH_fino' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.804s
+user	0m6.506s
+sys	0m1.529s
+rc=0
+=== VazamentoPecas
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoPecas.lean:40:66: warning: Variable name `hHm0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hHm0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoPecas.lean:52:5: warning: Variable name `hHm0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hHm0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoPecas.lean:86:72: warning: Variable name `hHm0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hHm0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoPecas.lean:105:5: warning: Variable name `hHm0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hHm0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoPecas.lean:132:20: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoPecas.lean:132:16: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoPecas.lean:132:20: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoPecas.lean:134:55: warning: Variable name `hHm0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hHm0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoPecas.lean:309:60: warning: Variable name `hG0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hG0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoPecas.lean:322:56: warning: Variable name `hG0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hG0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoPecas.lean:335:62: warning: Variable name `hG0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hG0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoPecas.lean:351:65: warning: Variable name `hG0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hG0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoPecas.lean:369:72: warning: Variable name `hG0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hG0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CotaDoVazamento.peca_X1b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.peca_X1d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.peca_Y1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.peca_Y3a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.peca_Y3b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.peca_Z2b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.peca_Z3' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.542s
+user	0m9.209s
+sys	0m1.598s
+rc=0
+=== VazamentoBlocoInst
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoBlocoInst.lean:68:39: warning: Variable name `hc0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoBlocoInst.lean:69:24: warning: Variable name `hβ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hβ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CotaDoVazamento.bloco_inst' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.384s
+user	0m3.272s
+sys	0m1.404s
+rc=0
+=== VazamentoBlocoK
+'CotaDoVazamento.rhs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m23.612s
+user	0m22.833s
+sys	0m1.395s
+rc=0
+=== VazamentoBlocoEps
+/mnt/c/Users/Leo/Desktop/rieman/cota_vazamento/VazamentoBlocoEps.lean:34:50: warning: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CotaDoVazamento.Peq_Ktot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.bloco_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m8.226s
+user	0m7.563s
+sys	0m1.437s
+rc=0
+=== VazamentoFinal
+'CotaDoVazamento.diadico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.Peq_restoD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.vazamento_pequeno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.cota_do_vazamento' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.gemeos_da_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.contagem_da_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m8.913s
+user	0m11.973s
+sys	0m1.504s
+rc=0

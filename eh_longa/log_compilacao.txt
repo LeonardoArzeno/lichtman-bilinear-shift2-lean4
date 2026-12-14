@@ -1,0 +1,70 @@
+=== SomaDeMobiusComLog.lean (módulo) ===
+'MostradoresEHLonga.abel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.soma_hiperbole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.identidade_harmonica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.decomposicao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.Rr_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.F1_limitada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.F1_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m8.251s
+user	0m12.788s
+sys	0m1.621s
+rc=0
+=== SerieSingular.lean (módulo) ===
+'MostradoresEHLonga.aS_convolucao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.FaS_eq_soma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.gS_abs_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.SS_produto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.SS_eq_tprod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.um_le_SS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.FaS_limitada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.FaS_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.901s
+user	0m6.177s
+sys	0m1.426s
+rc=0
+=== MostradoresNucleo.lean (módulo) ===
+'MostradoresEHLonga.corte_exato' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.classe_por_partes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.soma_Lambda_pares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.mostr_troca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.nucleo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.mostradores_assintotico' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m5.807s
+user	0m12.771s
+sys	0m1.674s
+rc=0
+=== GemeosDaEHLonga.lean (módulo) ===
+'MostradoresEHLonga.mostradores_EH_longa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.mostradores_BV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.gemeos_exato' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.gemeos_menos_vazamento' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.vazamento_sse_gemeos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.gemeos_por_baixo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.infinitos_de_cota_inferior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.infinitos_gemeos' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.386s
+user	0m8.025s
+sys	0m1.492s
+rc=0
+=== CorteSuave.lean ===
+'MostradoresEHLonga.vaz_sse_gemeos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.infinitos_de_vaz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.contagem_de_vaz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.somaG_perfil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.mostradoresHL_perfil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.peso_de_chi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.mostradoresHL_suave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.gemeos_suave_sse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.infinitos_gemeos_suave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.contagem_gemeos_suave' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.657s
+user	0m7.296s
+sys	0m1.532s
+rc=0

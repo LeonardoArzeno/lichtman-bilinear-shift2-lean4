@@ -1,0 +1,16 @@
+=== VazamentoChi (12/12/2026)
+'CotaDoVazamento.chiCorte_um' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.chiCorte_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.chiCorte_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.chiCorte_deriv1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.chiCorte_deriv2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.chiCorte_cont2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.chiCorte_d12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.chiCorte_d1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.gemeos_EHL_H1_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.contagem_EHL_H1_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m8.762s
+user	0m6.375s
+sys	0m3.183s
+rc=0

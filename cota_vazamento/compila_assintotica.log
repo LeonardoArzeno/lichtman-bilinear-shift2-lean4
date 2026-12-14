@@ -1,0 +1,7 @@
+'CotaDoVazamento.assintotica_da_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.assintotica_EHL_H1_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m50.698s
+user	0m34.057s
+sys	0m23.049s
+rc=0

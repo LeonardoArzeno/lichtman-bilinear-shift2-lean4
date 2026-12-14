@@ -1,0 +1,23 @@
+SS (produto até 1e6+2) = 1.3203237
+somaGemeos N / N = 1.312844
+Y = N^0.6 = 3981.1, mostradores d <= 251
+somaG(rampa Y) N / N        = 1.355267
+soma FaS((n+2)/Y) / N       = 1.356644
+diferença / N               = -0.001376
+controle (phi -> d) / N     = 1.930671
+P2: PASSOU
+P3: PASSOU
+CONTROLE: falhou como devia
+max |FaS(w) - SS| em w = 50..251: 0.07664
+   FaS(    10) = 1.467866
+   FaS(    50) = 1.396968
+   FaS(   100) = 1.364939
+   FaS(   251) = 1.338352
+   FaS(  1000) = 1.324065
+   FaS( 10000) = 1.320330
+P4: FALHOU
+l = (ln(N+2))^0.5 = 3.7169, e^(l/2) = 6.41, e^l = 41.14
+mostradores(tenda)/N = 1.309222, vazamento(tenda)/N = 0.003622, soma/N = 1.312844
+P1: PASSOU  erro relativo = 1.24e-15
+P5: PASSOU
+tempo: 3.7 s

@@ -1,0 +1,868 @@
+# Compilation of all 197 files, from scratch, in import order
+# 2026-12-14T18:30:38Z  lean: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+== cota_vazamento/Contagens.lean  rc=0  236s
+'CotaDoVazamento.card_dvd_mul_add_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.soma_tau_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.soma_inv_quad_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Colisao.lean  rc=0  46s
+'H1Lichtman.ind_distintos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.expande_florestas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_posto' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Determinante.lean  rc=0  8s
+'H1Lichtman.gram_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bilinear_det_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gramZ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Operadores.lean  rc=0  5s
+'H1Lichtman.log_convexo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.holder_adjunto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cota_traco' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Schur.lean  rc=0  3s
+'H1Lichtman.cs_ponderado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.schur_ponderado' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Tuplas.lean  rc=0  3s
+'H1Lichtman.insertNth_injective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.massa_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.um_menos_massa_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.um_menos_prod_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_pi_massa' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Vetores.lean  rc=0  3s
+'H1Lichtman.decomp_cramer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.reticulado_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_congruencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Dualidade.lean  rc=0  3s
+'H1Lichtman.en_mul_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_gram_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.dualidade' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1GRHBase.lean  rc=0  13s
+'H1Lichtman.GRH.LFunction_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.char_eq_primitivo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.tsum_rpow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_LFunction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_inv_LFunction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1GRHCresc.lean  rc=0  4s
+'H1Lichtman.norm_soma_char_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.serieA_eq_LFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_LFunction_faixa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.G1_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.G1_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_G1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1GRHLog.lean  rc=0  4s
+'H1Lichtman.existe_log_bola' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bc_bola' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.inv_dentro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.tres_circulos' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Zeta.lean  rc=0  5s
+'H1Lichtman.gram_KL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gram_kth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gram_potencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gram_grande' depends on axioms: [propext, Classical.choice, Quot.sound]
+== eh_longa/SomaDeMobiusComLog.lean  rc=0  28s
+'MostradoresEHLonga.abel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.soma_hiperbole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.identidade_harmonica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.decomposicao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.Rr_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.F1_limitada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.F1_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Processo.lean  rc=0  3s
+'H1Lichtman.expande' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cauda_norma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cs_pond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.schur_opK' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Reticulado.lean  rc=0  4s
+'H1Lichtman.abs_detR_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.existe_curto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.curto_grande' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.existe_minimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.minimo_primitivo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.base_reduzida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.coordenadas_caixa' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Energia.lean  rc=0  3s
+'H1Lichtman.soma_inv_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gram_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.energia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.energia_intervalos' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1GRHInversa.lean  rc=0  7s
+'H1Lichtman.inv_L_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Zf_eq_LSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.differentiableOn_Zf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Zf_compacto' depends on axioms: [propext, Classical.choice, Quot.sound]
+== eh_longa/SerieSingular.lean  rc=0  3s
+'MostradoresEHLonga.aS_convolucao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.FaS_eq_soma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.gS_abs_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.SS_produto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.SS_eq_tprod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.um_le_SS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.FaS_limitada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.FaS_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1GRHEuler.lean  rc=0  5s
+'H1Lichtman.differentiableOn_Ez' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_Ez_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.prod_real_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== eh_longa/MostradoresNucleo.lean  rc=0  10s
+'MostradoresEHLonga.corte_exato' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.classe_por_partes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.soma_Lambda_pares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.mostr_troca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.nucleo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.mostradores_assintotico' depends on axioms: [propext, Classical.choice, Quot.sound]
+== eh_longa/GemeosDaEHLonga.lean  rc=0  3s
+'MostradoresEHLonga.mostradores_EH_longa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.mostradores_BV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.gemeos_exato' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.gemeos_menos_vazamento' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.vazamento_sse_gemeos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.gemeos_por_baixo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.infinitos_de_cota_inferior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.infinitos_gemeos' depends on axioms: [propext, Classical.choice, Quot.sound]
+== eh_longa/CorteSuave.lean  rc=0  5s
+'MostradoresEHLonga.vaz_sse_gemeos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.infinitos_de_vaz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.contagem_de_vaz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.somaG_perfil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.mostradoresHL_perfil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.peso_de_chi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.mostradoresHL_suave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.gemeos_suave_sse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.infinitos_gemeos_suave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MostradoresEHLonga.contagem_gemeos_suave' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoBase.lean  rc=0  3s
+'CotaDoVazamento.vaughan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.gV_extrai' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.abs_gV_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.bonferroni' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoRamare.lean  rc=0  4s
+'CotaDoVazamento.ramare_bom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.ramare_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.soma_padroes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.ativo_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.passivo_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1GRHEuler2.lean  rc=0  3s
+'H1Lichtman.LSeries_nuZ_chi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.LSeries_nuZ_chi_Zf' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1GRHMellin.lean  rc=0  5s
+'H1Lichtman.mellin_peso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_pesoM_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.inversao_peso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.representacao' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1GRHRet.lean  rc=0  10s
+'H1Lichtman.soma_suave_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoBilinear.lean  rc=0  7s
+'CotaDoVazamento.troca_ramare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.particao_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.caixa_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoTipoII.lean  rc=0  3s
+'CotaDoVazamento.conv_dupla' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.subdiv_peca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.conta_pares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.troca_padrao' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoTipoIIGlobal.lean  rc=0  7s
+== cota_vazamento/VazamentoTipoIIFinal.lean  rc=0  4s
+'CotaDoVazamento.peca_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.TII_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.tipoII_padrao' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoTipoIBase.lean  rc=0  3s
+'CotaDoVazamento.aplica_BV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.classe_unica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.bonf_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.esymm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.crivo_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Divisores.lean  rc=0  3s
+'H1Lichtman.tau_sq_le_tau4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.tau4_le_triplas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.card_PA_dvd_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_tau_sq_PA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.tau_mul_primo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_tau_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Nucleos.lean  rc=0  5s
+'H1Lichtman.integral_ee_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Hmaj_add_Hmin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bruto_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.vol_arcoMaior_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_Hmaj_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_Hmin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Hmaj_fora' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1ValorMedio.lean  rc=0  4s
+'H1Lichtman.valor_medio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.valor_medio_janela' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.dpol_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conv_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.valor_medio_MN' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoTipoI.lean  rc=0  10s
+'CotaDoVazamento.TI_bonf1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.TI_bonf2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.linha_BV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.TI_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13ColisaoAbs.lean  rc=0  3s
+'H1Lichtman.soma_ee_ortog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.dist_expande' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.prod_multE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_fatorR' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13ColisaoBaixo.lean  rc=0  3s
+'H1Lichtman.termoF_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_peso_fases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cota_posto_baixo' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Familia.lean  rc=0  3s
+'H1Lichtman.aProd_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.aProd_impar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.aProd_ge_tres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.card_Afam_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.card_Afam_dvd_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.card_pares_comuns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.fator_de_nao_coprimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Fourier.lean  rc=0  4s
+'H1Lichtman.contDiff_psi1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.psiHat_decai' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.psiHat_integravel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.psi1_inversao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Phi_inversao' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1GrandesValores.lean  rc=0  27s
+'H1Lichtman.qpol_eq_pdp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_grandes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.integral_dividido' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1PotenciaB.lean  rc=0  4s
+'H1Lichtman.bpol_pow_dpol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.fibra_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.energia_coefR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_grandesB' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoExcepcional.lean  rc=0  4s
+'CotaDoVazamento.psi_bloco' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.crivo_superior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.alternada_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.soma_inv_Pint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.prod_PS_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.exc_reduz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.exc_par' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoTipoIRestos.lean  rc=0  6s
+'CotaDoVazamento.resto1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.resto2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13ColisaoAlto.lean  rc=0  4s
+'H1Lichtman.cota_posto_alto' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13ColisaoFinal.lean  rc=0  4s
+'H1Lichtman.cota_colisao' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Limpa.lean  rc=0  4s
+'H1Lichtman.denominador_grande' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gramZ_longe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.aresta_limpa' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13LimpaFina.lean  rc=0  4s
+'H1Lichtman.gramZ_longe2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.aresta_limpa2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Contagem.lean  rc=0  9s
+'H1Lichtman.card_janela_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.nucleo_contagem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_tau_sq_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_quadruplas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_quadruplas_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_quadruplas_p'' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Decomposicao.lean  rc=0  3s
+'H1Lichtman.soma_q_unico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.lema92i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.par_coprimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.SY_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.decomposicao' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Janela.lean  rc=0  4s
+'H1Lichtman.janela_BMN' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Separacao.lean  rc=0  4s
+'H1Lichtman.separacao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.separacao_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.psiHat_janelas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.janela_xi' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoTipoIForma.lean  rc=0  3s
+'CotaDoVazamento.padrao_expande' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.aVLe_Rz_par' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.conv_Rz_soma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.conv_LogZ_soma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.abel_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Celulas.lean  rc=0  6s
+'H1Lichtman.lip_psi1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.lip_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.nucleo_aprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_larga' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Cotas.lean  rc=0  6s
+'H1Lichtman.cota_Eraw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cota_Emaj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cota_Enp' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Eta.lean  rc=0  3s
+'H1Lichtman.eta0_particao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.lip_eta0' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1LadoC.lean  rc=0  3s
+'H1Lichtman.Cd_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Cd_janela' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoBloco.lean  rc=0  3s
+'CotaDoVazamento.TI_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.soma_inv_Pint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.card_nao_tipico' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoDecomp.lean  rc=0  3s
+'CotaDoVazamento.bloco_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.cota_np' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoExcTotal.lean  rc=0  8s
+'CotaDoVazamento.soma_x_PS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.exc_bv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.exc_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.exc_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoTipoIBloco.lean  rc=0  5s
+'CotaDoVazamento.TI_unif' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.TI_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.abs_aVLamLe_le'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.abs_aV_log_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.TI_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.TI_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoTipoIIBloco.lean  rc=0  5s
+'CotaDoVazamento.J0_lema' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.p2_termo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.TII_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Estados.lean  rc=0  3s
+'H1Lichtman.prodTup_ins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.compat_ins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.ins_mem_Tup' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Lema95.lean  rc=0  5s
+'H1Lichtman.caminho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.holder_auto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.lema95' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Ponte.lean  rc=0  3s
+'H1Lichtman.DadosOp.termoC_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.ponte_l' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Pair_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1ArcoA.lean  rc=0  3s
+'H1Lichtman.Smaj_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_Smaj_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1ArcoB.lean  rc=0  3s
+'H1Lichtman.Iθ_pesos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cel_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1ArcoC.lean  rc=0  3s
+'H1Lichtman.aprox_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.nucleo_fora' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_Wuc_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1ArcoD.lean  rc=0  11s
+'H1Lichtman.celula_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.termo_erro' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1ArcoE.lean  rc=0  4s
+'H1Lichtman.erro_celulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1ArcoF.lean  rc=0  14s
+'H1Lichtman.main_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Assintotica.lean  rc=0  3s
+'H1Lichtman.pot_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.rpow_le_eps_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.pot_le_raiz_Pp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.pot_exp_le_quarta' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1LadoD.lean  rc=0  3s
+'H1Lichtman.conv2_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.janela_Ddc' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Prop81.lean  rc=0  4s
+'H1Lichtman.nuZ_zero_de_nao_unidade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.prop81_classe' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Reducao.lean  rc=0  11s
+'H1Lichtman.eta_le_um' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.aProd_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.fecha_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.fecha_maj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.fecha_np' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoBlocoCota.lean  rc=0  6s
+'CotaDoVazamento.bloco_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Diadico.lean  rc=0  5s
+'H1Lichtman.DadosOp.condEst_auto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_e_termoC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.somaDiadica_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Massa.lean  rc=0  3s
+'H1Lichtman.DadosOp.cop_m_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cop_r_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_dt_termoD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.ponte_912' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Final.lean  rc=0  9s
+'H1Lichtman.bilinear_de_arcos' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1LadoC2.lean  rc=0  4s
+'H1Lichtman.ee_periodo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Cdc_eq_Cd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.janela_Cdc_triv' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1LadoC3.lean  rc=0  6s
+'H1Lichtman.cotaB_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.janela_Cdc_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoAssint.lean  rc=0  3s
+'CotaDoVazamento.K1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.K2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.K3' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoParametros.lean  rc=0  3s
+'CotaDoVazamento.soma_Pz_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.G1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.G2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.G3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.G4' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Hermitiano.lean  rc=0  3s
+'H1Lichtman.Hmin_neg_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Tmat_herm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.nucleo_suporte' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.lema95_estados' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Lema93.lean  rc=0  5s
+'H1Lichtman.DadosOp.Maux_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.lema93' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Parseval.lean  rc=0  6s
+'H1Lichtman.parseval_trig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bessel_trig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.reducao_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Intervalos.lean  rc=0  4s
+'H1Lichtman.cel_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.filtro_Ioc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Amc_Ioc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Anc_diadico' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoParamFatos.lean  rc=0  4s
+'CotaDoVazamento.two_pow_t1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.nT_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.delta_M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.delta_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.P_le_t0' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoParamFatos2.lean  rc=0  3s
+'CotaDoVazamento.two_pow_B_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.primos_medios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.fat_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.jmax_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.card_J0_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Fibras.lean  rc=0  7s
+'H1Lichtman.DadosOp.prodTup_unico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.fv_constante' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.lema95_f' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Norma.lean  rc=0  4s
+'H1Lichtman.DadosOp.inner_fE_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.inner_fE_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.identidade_919' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.norma_f_921' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cota_fAf' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1ArcoTotal.lean  rc=0  4s
+'H1Lichtman.cel_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.card_chaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.arco_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1CotaB.lean  rc=0  6s
+'H1Lichtman.cotaB_explicita' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Janelas.lean  rc=0  3s
+'H1Lichtman.hVD_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.hVC'_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Janelas2.lean  rc=0  17s
+'H1Lichtman.hVC_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1MaioresA.lean  rc=0  3s
+'H1Lichtman.card_Gs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.aProd_gt_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.chave_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1MaioresB.lean  rc=0  11s
+'H1Lichtman.cota_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cota_VD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cota_VCl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cota_VC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cota_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cota_orcamento' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1MaioresC.lean  rc=0  8s
+'H1Lichtman.card_chaves_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.hVC_celula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Mm_celula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Y_faixa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cotaB_celula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cotaER_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.hER_celula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cota_Iθ' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1MaioresD.lean  rc=0  8s
+'H1Lichtman.orcamentos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.orcamento4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.supK_grande' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cotaB_ponto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cotaB_assint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cond_ev' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoNiveis.lean  rc=0  4s
+'CotaDoVazamento.nivel_TI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.nivel_BV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.atom_NH_fino' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoPecas.lean  rc=0  4s
+'CotaDoVazamento.peca_X1b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.peca_X1d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.peca_Y1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.peca_Y3a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.peca_Y3b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.peca_Z2b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.peca_Z3' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Montagem9.lean  rc=0  3s
+'H1Lichtman.DadosOp.cota_somaDiadica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.prop91_de_94_96' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoBlocoInst.lean  rc=0  4s
+'CotaDoVazamento.bloco_inst' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoBlocoK.lean  rc=0  20s
+'CotaDoVazamento.rhs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13BomEstado.lean  rc=0  4s
+'H1Lichtman.cob_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.lenCob_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.domina_ruim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.len1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.len2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Teste917.lean  rc=0  3s
+'H1Lichtman.soma_geom_espacada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.card_prodsZ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.len2_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cota_917' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoBlocoEps.lean  rc=0  7s
+'CotaDoVazamento.Peq_Ktot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.bloco_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoFinal.lean  rc=0  8s
+'CotaDoVazamento.diadico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.Peq_restoD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.vazamento_pequeno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.cota_do_vazamento' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.gemeos_da_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.contagem_da_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Cor101.lean  rc=0  5s
+'H1Lichtman.x0V_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cor101_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.intW_de_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_sobreposicao' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13LemaA1.lean  rc=0  5s
+'H1Lichtman.card_SL_linha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.card_CRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.razao_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.contaCor_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cor101_de_lemaA1' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoChi.lean  rc=0  3s
+'CotaDoVazamento.chiCorte_um' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.chiCorte_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.chiCorte_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.chiCorte_deriv1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.chiCorte_deriv2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.chiCorte_cont2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.chiCorte_d12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.chiCorte_d1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.gemeos_EHL_H1_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.contagem_EHL_H1_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Conta.lean  rc=0  2s
+'H1Lichtman.cntF_cob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cntF_maj1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cntF_maj2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Relativo.lean  rc=0  8s
+'H1Lichtman.gcd_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.tau_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_termoT_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== cota_vazamento/VazamentoAssintotica.lean  rc=0  3s
+'CotaDoVazamento.assintotica_da_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CotaDoVazamento.assintotica_EHL_H1_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13CoordRel.lean  rc=0  3s
+'H1Lichtman.rV_gV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.bomL_gV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.mobR_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.detN_relV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.y_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Criticos.lean  rc=0  3s
+'H1Lichtman.DadosOp.bomR_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.card_critVals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.mem_critVals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.celulas_ponto' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Lema94.lean  rc=0  7s
+'H1Lichtman.DadosOp.prod_ps_inv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_inv_aProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.pair_menos_pairA_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_Hmin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cota_alvo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.conta_ruins' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Lema94Final.lean  rc=0  14s
+'H1Lichtman.DadosOp.t_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.lema94' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Prop91.lean  rc=0  3s
+'H1Lichtman.DadosOp.prop91_de_cor101_96' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Prop91A1.lean  rc=0  3s
+'H1Lichtman.DadosOp.prop91_de_lemaA1_96' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Gemeos.lean  rc=0  3s
+'H1Lichtman.gemeos_de_arcos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.assintotica_de_arcos' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1Maiores.lean  rc=0  6s
+'H1Lichtman.num_jan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cota_Iθ_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cota_Smaj_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.maiores_de_prop81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bilinear_de_prop81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gemeos_de_prop81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.assintotica_de_prop81' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13ContaCelulas.lean  rc=0  3s
+'H1Lichtman.cnt_H_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cnt_F_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_eq_discr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.discr_celulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.discr_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Memoria.lean  rc=0  3s
+'H1Lichtman.linP_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.nuP_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1GRHProp81.lean  rc=0  15s
+'H1Lichtman.soma_aspera_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.prop81_de_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.maiores_de_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bilinear_de_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gemeos_de_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.assintotica_de_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13CelulaRegular.lean  rc=0  8s
+'H1Lichtman.fora' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.dentro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cobre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.larguras' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13CotasCelula.lean  rc=0  9s
+'H1Lichtman.faixa_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.externa_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.celula_boa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.celula_ruim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.celula_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.faixa_le'' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Instancia.lean  rc=0  3s
+'H1Lichtman.DadosOp.momento_medio_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13MediaPasseio.lean  rc=0  7s
+'H1Lichtman.conta_B1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_B2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.media_passeio' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Cruas.lean  rc=0  9s
+'H1Lichtman.DadosOp.coluna_transM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.linha_prescrita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.norma_crua' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Bloco.lean  rc=0  13s
+'H1Lichtman.longe_de_menor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.caixa_reduzida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bilinear_bloco' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13MatrizPosicao.lean  rc=0  6s
+'H1Lichtman.operador_de_blocos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.matriz_posicao' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Conversao.lean  rc=0  4s
+'H1Lichtman.reducao_fourier_fs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conversao_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13LimpaEstados.lean  rc=0  6s
+'H1Lichtman.DadosOp.fatora_kerEnl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.norma_enl' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13ArestaLimpa.lean  rc=0  4s
+'H1Lichtman.acoplamento' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.limpo_eq_enl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.norma_limpa' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Ligadas.lean  rc=0  3s
+'H1Lichtman.DadosOp.ligado_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.hK_de_partes' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13ContaReta.lean  rc=0  10s
+'H1Lichtman.linP_cong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_reta' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13SomasAbst.lean  rc=0  3s
+'H1Lichtman.DadosOp.soma_alvos_abst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_fontes_abst' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13TransK.lean  rc=0  5s
+'H1Lichtman.DadosOp.coluna_pesoR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.linha_transK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.coluna_transK' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Maior.lean  rc=0  9s
+'H1Lichtman.DadosOp.linha_maiorI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.coluna_maiorS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.norma_maior' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Fase.lean  rc=0  5s
+'H1Lichtman.no_maximo_dois' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.fase_alvo' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13CruaNucleo.lean  rc=0  4s
+'H1Lichtman.DadosOp.conta_boa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.nucleo_cru' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13CruaLinha.lean  rc=0  7s
+'H1Lichtman.DadosOp.kBruto_eq_transK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.fase_de_adm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.peso_pend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.linha_brutoI' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13NormaAssinada.lean  rc=0  5s
+'H1Lichtman.DadosOp.peso_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.pont_brutoS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.coluna_brutoS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.norma_bruto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.hK_explicita' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Passeio.lean  rc=0  5s
+'H1Lichtman.DadosOp.TR_hist' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Vidas.lean  rc=0  3s
+'H1Lichtman.DadosOp.Passeio.memG_unico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Passeio.registro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Passeio.distAbs_Scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Passeio.S_eq_Scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13CruaRefinada.lean  rc=0  5s
+'H1Lichtman.DadosOp.linha_transKI0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.coluna_transKS0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_escolhasS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.coluna_brutoSany' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.norma_bruto2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.hK_explicita2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Registros.lean  rc=0  4s
+'H1Lichtman.DadosOp.posE_mkA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.memH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.distAbs_de_distintos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.distintos_de_distAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Genuino.lean  rc=0  3s
+'H1Lichtman.DadosOp.prodTup_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.genuino' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Bijecao.lean  rc=0  3s
+'H1Lichtman.DadosOp.phi_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.phi_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.memG_memorias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.phi_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.momento_verd_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.traco_momento' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13BijecaoGeral.lean  rc=0  8s
+'H1Lichtman.DadosOp.ini_geral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.transM_KwL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.phiG_can' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.momento_geral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13FatorPasseio.lean  rc=0  3s
+'H1Lichtman.DadosOp.pend_passeioL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.promo_passeioL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.PsiG_fator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.KwL_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.PsiG1_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Nascimentos.lean  rc=0  4s
+'H1Lichtman.DadosOp.NasG_born' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.born_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.NasG_verd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.divP_psH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.uH_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13PsiRelativo.lean  rc=0  3s
+'H1Lichtman.DadosOp.PsiG1_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.prod_testes' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Reindexa.lean  rc=0  6s
+'H1Lichtman.DadosOp.ponto_fibra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_relativa' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13MediaBases.lean  rc=0  3s
+'H1Lichtman.DadosOp.w2_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.media_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13H96Reducao.lean  rc=0  5s
+'H1Lichtman.DadosOp.h96_reducao' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13H96Explicita.lean  rc=0  4s
+'H1Lichtman.DadosOp.momento_medio_explicito' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.h96_explicita' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13CotaUniforme.lean  rc=0  5s
+'H1Lichtman.DadosOp.cotaH_le_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13RetaCelula.lean  rc=0  8s
+'H1Lichtman.DadosOp.reta_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.piso_separa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.tau_cel' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13SomaCH.lean  rc=0  5s
+'H1Lichtman.DadosOp.soma_CH' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13H96Uniforme.lean  rc=0  3s
+'H1Lichtman.DadosOp.h96_uniforme' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13SomaDet.lean  rc=0  3s
+'H1Lichtman.DadosOp.soma_multiplos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_n_KwTZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Caminhos.lean  rc=0  3s
+'H1Lichtman.DadosOp.soma_tuplas' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13CotaPi.lean  rc=0  7s
+'H1Lichtman.DadosOp.cotaH_le_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13NascMemoria.lean  rc=0  3s
+'H1Lichtman.DadosOp.pi_le_nasW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.born_inj_HH' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13SomaCHPi.lean  rc=0  4s
+'H1Lichtman.DadosOp.soma_CH_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13CaminhosMemoria.lean  rc=0  4s
+'H1Lichtman.DadosOp.soma_nas_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13LinhaMemoria.lean  rc=0  3s
+'H1Lichtman.DadosOp.linha_memoria' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13H96Pi.lean  rc=0  4s
+'H1Lichtman.DadosOp.h96_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13CotasDados.lean  rc=0  7s
+'H1Lichtman.DadosOp.famB_cotas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Pmax_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13H96Dados.lean  rc=0  5s
+'H1Lichtman.DadosOp.h96_dados' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13H96Final.lean  rc=0  4s
+'H1Lichtman.DadosOp.momento_medio_explicitoT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.h96_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Vi.lean  rc=0  3s
+'H1Lichtman.DadosOp.prod_fator_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.V_cotas' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Suporte.lean  rc=0  3s
+'H1Lichtman.Dados.SminPrim_eq_zero_of_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Dados.escala_de_Smin' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13MomSimples.lean  rc=0  4s
+'H1Lichtman.card_basePts_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cotaMomT_simples' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13NormasL.lean  rc=0  6s
+'H1Lichtman.DadosOp.Rcru_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Ccru_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.rhoBruto2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.rhoMaior_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.rhoLimpa_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13CblocoY.lean  rc=0  9s
+'H1Lichtman.Cbloco_div_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13AssintFerr.lean  rc=0  3s
+'H1Lichtman.ev_pot_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_pot_le_pot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_log_le_pot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_pot_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Prop91H96.lean  rc=0  4s
+'H1Lichtman.DadosOp.h96_escala' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.prop91_h96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.pot_R_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13MomL.lean  rc=0  4s
+'H1Lichtman.termo1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.termo2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cotaMomT_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13TermoR.lean  rc=0  9s
+'H1Lichtman.DadosOp.cotaV_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.delta96_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.termoR_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Num.lean  rc=0  4s
+'H1Lichtman.DadosOp.num1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.numPar_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.num2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Lado.lean  rc=0  3s
+'H1Lichtman.card_primeFactors_le_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.wP_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.omega_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Sb_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.E_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.card_Tup_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.card_Afam_le_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Tau.lean  rc=0  15s
+'H1Lichtman.DadosOp.tau_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13EpsGamma.lean  rc=0  4s
+'H1Lichtman.Cbloco_div_le'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.rho2T_le_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.rhoc2T_le_Gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Escala1.lean  rc=0  3s
+'H1Lichtman.soma_lam_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Y_fatos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.nuP_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Partes.lean  rc=0  6s
+'H1Lichtman.parte_T1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.parte_T2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Regime.lean  rc=0  4s
+== h1_lichtman/H13Escala.lean  rc=0  87s
+'H1Lichtman.DadosOp.menores_escala' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13RegimeA.lean  rc=0  8s
+'H1Lichtman.ev_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_r0_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_ZΔ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13RegimeB.lean  rc=0  9s
+'H1Lichtman.ev_Rc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_RC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_B1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_E1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_CB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_M1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_T3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_T1' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13RegimeC.lean  rc=0  8s
+'H1Lichtman.ev_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_lin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gAf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gTup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gκV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gSb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_g18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gW0' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13RegimeD.lean  rc=0  16s
+'H1Lichtman.ev_gPP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gNb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gFQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13RegimeE.lean  rc=0  16s
+'H1Lichtman.ev_ce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_T2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H13Menores.lean  rc=0  6s
+'H1Lichtman.ev_Regime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.menores_de_lemaA1' depends on axioms: [propext, Classical.choice, Quot.sound]
+== h1_lichtman/H1GRHA1.lean  rc=0  3s
+'H1Lichtman.bilinear_de_GRH_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gemeos_de_GRH_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.assintotica_de_GRH_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+# done: 197 files, failure=0

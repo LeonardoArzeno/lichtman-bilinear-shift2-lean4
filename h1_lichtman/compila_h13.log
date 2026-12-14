@@ -1,0 +1,779 @@
+== H13Determinante.lean
+'H1Lichtman.gram_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bilinear_det_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gramZ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.333s
+rc=0
+== H13Operadores.lean
+'H1Lichtman.log_convexo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.holder_adjunto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cota_traco' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.367s
+rc=0
+== H13Schur.lean
+'H1Lichtman.cs_ponderado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.schur_ponderado' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m2.856s
+rc=0
+== H13Limpa.lean
+'H1Lichtman.denominador_grande' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gramZ_longe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.aresta_limpa' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.892s
+rc=0
+== H13Vetores.lean
+'H1Lichtman.decomp_cramer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.reticulado_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_congruencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.305s
+rc=0
+== H13Reticulado.lean
+'H1Lichtman.abs_detR_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.existe_curto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.curto_grande' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.existe_minimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.minimo_primitivo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.base_reduzida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.coordenadas_caixa' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.935s
+rc=0
+== H13Tuplas.lean
+'H1Lichtman.insertNth_injective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.massa_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.um_menos_massa_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.um_menos_prod_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_pi_massa' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.122s
+rc=0
+== H13Estados.lean
+'H1Lichtman.prodTup_ins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.compat_ins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.ins_mem_Tup' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.261s
+rc=0
+== H13Ponte.lean
+'H1Lichtman.DadosOp.termoC_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.ponte_l' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Pair_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.406s
+rc=0
+== H13Diadico.lean
+'H1Lichtman.DadosOp.condEst_auto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_e_termoC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.somaDiadica_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.569s
+rc=0
+== H13Massa.lean
+'H1Lichtman.DadosOp.cop_m_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cop_r_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_dt_termoD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.ponte_912' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.344s
+rc=0
+== H13Lema93.lean
+'H1Lichtman.DadosOp.Maux_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.lema93' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.282s
+rc=0
+== H13Lema95.lean
+'H1Lichtman.caminho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.holder_auto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.lema95' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m6.353s
+rc=0
+== H13Hermitiano.lean
+'H1Lichtman.Hmin_neg_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Tmat_herm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.nucleo_suporte' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.lema95_estados' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.647s
+rc=0
+== H13Fibras.lean
+'H1Lichtman.DadosOp.prodTup_unico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.fv_constante' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.lema95_f' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m7.657s
+rc=0
+== H13Norma.lean
+'H1Lichtman.DadosOp.inner_fE_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.inner_fE_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.identidade_919' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.norma_f_921' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cota_fAf' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.633s
+rc=0
+== H13Montagem9.lean
+'H1Lichtman.DadosOp.cota_somaDiadica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.prop91_de_94_96' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.536s
+rc=0
+== H13BomEstado.lean
+'H1Lichtman.cob_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.lenCob_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.domina_ruim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.len1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.len2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.184s
+rc=0
+== H13Teste917.lean
+'H1Lichtman.soma_geom_espacada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.card_prodsZ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.len2_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cota_917' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.311s
+rc=0
+--- 13/12/2026 (pedido "pode continuar"): +4 arquivos (H13Norma, H13Montagem9, H13BomEstado, H13Teste917), rc=0, axiomas padrão, sem sorry
+== H13Cor101.lean
+'H1Lichtman.x0V_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cor101_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.intW_de_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_sobreposicao' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.227s
+rc=0
+== H13Conta.lean
+'H1Lichtman.cntF_cob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cntF_maj1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cntF_maj2' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.322s
+rc=0
+== H13Relativo.lean
+'H1Lichtman.gcd_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.tau_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_termoT_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m9.302s
+rc=0
+== H13Lema94.lean
+'H1Lichtman.DadosOp.prod_ps_inv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_inv_aProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.pair_menos_pairA_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_Hmin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cota_alvo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.conta_ruins' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m8.086s
+rc=0
+== H13Lema94Final.lean
+'H1Lichtman.DadosOp.t_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.lema94' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m15.043s
+rc=0
+== H13Prop91.lean
+'H1Lichtman.DadosOp.prop91_de_cor101_96' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.993s
+rc=0
+--- 13/12/2026 (pedido "continue a etapa 1.3"): +6 arquivos (H13Cor101, H13Conta, H13Relativo, H13Lema94, H13Lema94Final, H13Prop91), rc=0, axiomas padrão, sem sorry
+== H13LemaA1.lean
+'H1Lichtman.card_SL_linha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.card_CRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.razao_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.contaCor_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cor101_de_lemaA1' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.878s
+rc=0
+== H13Prop91A1.lean
+'H1Lichtman.DadosOp.prop91_de_lemaA1_96' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.891s
+rc=0
+== H13Colisao.lean
+'H1Lichtman.ind_distintos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.expande_florestas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_posto' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.020s
+rc=0
+--- 13/12/2026 noite (pedidos "continue a etapa 1.3" e "continue até terminar"): +3 arquivos (H13LemaA1, H13Prop91A1, H13Colisao), rc=0, axiomas padrão, sem sorry
+== H13Memoria.lean
+'H1Lichtman.linP_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.nuP_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.452s
+rc=0
+== H13Processo.lean
+'H1Lichtman.expande' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cauda_norma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cs_pond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.schur_opK' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m2.951s
+rc=0
+== H13ColisaoAbs.lean
+'H1Lichtman.soma_ee_ortog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.dist_expande' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.prod_multE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_fatorR' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.695s
+rc=0
+== H13ColisaoBaixo.lean
+'H1Lichtman.termoF_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_peso_fases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cota_posto_baixo' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.950s
+rc=0
+== H13ColisaoAlto.lean
+'H1Lichtman.cota_posto_alto' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.727s
+rc=0
+== H13ColisaoFinal.lean
+'H1Lichtman.cota_colisao' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.282s
+rc=0
+--- 13/12/2026 noite (pedido "continue até terminar"): +6 arquivos (H13Memoria, H13Processo, H13ColisaoAbs, H13ColisaoBaixo, H13ColisaoAlto, H13ColisaoFinal), rc=0, axiomas padrão, sem sorry
+== H13Instancia.lean
+'H1Lichtman.DadosOp.momento_medio_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.221s
+rc=0
+--- 13/12/2026 noite (pedido "continue até terminar"): +1 arquivo (H13Instancia: momento com memória e `momento_medio_le`), rc=0, axiomas padrão, sem sorry
+== H13Cruas.lean
+'H1Lichtman.DadosOp.coluna_transM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.linha_prescrita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.norma_crua' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m9.540s
+rc=0
+--- 14/12/2026 madrugada (pedido "continue ate terminar"): +1 arquivo (H13Cruas: linha e coluna cruas da aresta media, Schur; hipoteses hKc e hAr de momento_medio_le), rc=0, axiomas padrao, sem sorry
+== H13Parseval.lean
+'H1Lichtman.parseval_trig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bessel_trig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.reducao_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m6.911s
+rc=0
+== H13LimpaFina.lean
+'H1Lichtman.gramZ_longe2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.aresta_limpa2' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.052s
+rc=0
+--- 14/12/2026 madrugada (pedido "continue ate terminar"): +2 arquivos (H13Parseval: Parseval/Bessel no circulo e reducao_fourier; H13LimpaFina: gramZ_longe2 e aresta_limpa2 com o denominador de Dirichlet), rc=0, axiomas padrao, sem sorry
+== H13Bloco.lean
+'H1Lichtman.longe_de_menor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.caixa_reduzida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bilinear_bloco' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m14.191s
+rc=0
+--- 14/12/2026 madrugada (pedido "continue ate terminar"): +1 arquivo (H13Bloco: arcos menores => LongeRac, caixa_reduzida, coordenadas do bloco, bilinear_bloco), rc=0, axiomas padrao, sem sorry
+== H13MatrizPosicao.lean
+'H1Lichtman.operador_de_blocos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.matriz_posicao' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m7.244s
+rc=0
+--- 14/12/2026 madrugada (pedido "continue ate terminar"): +1 arquivo (H13MatrizPosicao: operador_de_blocos, faixas e classes de retas, matriz_posicao), rc=0, axiomas padrao, sem sorry
+== H13Conversao.lean
+'H1Lichtman.reducao_fourier_fs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conversao_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.941s
+rc=0
+--- 14/12/2026 manha (pedido "continue ate terminar"): +1 arquivo (H13Conversao: reducao_fourier_fs, conversao_fourier), rc=0, axiomas padrao, sem sorry
+== H13LimpaEstados.lean
+'H1Lichtman.DadosOp.fatora_kerEnl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.norma_enl' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m6.059s
+rc=0
+--- 14/12/2026 manha (pedido "continue ate terminar"): +1 arquivo (H13LimpaEstados: fatora_kerEnl, norma_enl = aresta limpa alargada nos estados), rc=0, axiomas padrao, sem sorry
+== H13ArestaLimpa.lean
+'H1Lichtman.acoplamento' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.limpo_eq_enl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.norma_limpa' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.575s
+rc=0
+--- 14/12/2026 manha (pedido "continue ate terminar"): +1 arquivo (H13ArestaLimpa: acoplamento, inclusao-exclusao, limpo_eq_enl, norma_limpa), rc=0, axiomas padrao, sem sorry
+== H13Ligadas.lean
+'H1Lichtman.DadosOp.ligado_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.hK_de_partes' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.807s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13Ligadas: kLigado = kBruto - kMaior, hK_de_partes), rc=0, axiomas padrao, sem sorry
+== H13ContaReta.lean
+'H1Lichtman.linP_cong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_reta' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m11.066s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13ContaReta: linP_cong, conta_congruencia2, conta_reta), rc=0, axiomas padrao, sem sorry
+== H13SomasAbst.lean
+'H1Lichtman.DadosOp.soma_alvos_abst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_fontes_abst' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.963s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13SomasAbst: soma_alvos_abst, soma_fontes_abst), rc=0, axiomas padrao, sem sorry
+== H13TransK.lean
+'H1Lichtman.DadosOp.coluna_pesoR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.linha_transK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.coluna_transK' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.390s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13TransK: transK, coluna_pesoR, linha_transK, coluna_transK), rc=0, axiomas padrao, sem sorry
+== H13Maior.lean
+'H1Lichtman.DadosOp.linha_maiorI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.coluna_maiorS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.norma_maior' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m10.439s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13Maior: linha_maiorI, coluna_maiorS, norma_maior = parte maior das arestas ligadas), rc=0, axiomas padrao, sem sorry
+== H13Fase.lean
+'H1Lichtman.no_maximo_dois' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.fase_alvo' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.374s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13Fase: no_maximo_dois, fase_alvo), rc=0, axiomas padrao, sem sorry
+== H13CruaNucleo.lean
+'H1Lichtman.DadosOp.conta_boa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.nucleo_cru' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.927s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13CruaNucleo: conta_ruim, conta_boa, nucleo_cru), rc=0, axiomas padrao, sem sorry
+== H13CruaLinha.lean
+'H1Lichtman.DadosOp.kBruto_eq_transK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.fase_de_adm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.peso_pend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.linha_brutoI' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m7.875s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13CruaLinha: kBruto_eq_transK, fase_de_adm, peso_pend, linha_brutoI), rc=0, axiomas padrao, sem sorry
+== H13NormaAssinada.lean
+'H1Lichtman.DadosOp.peso_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.pont_brutoS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.coluna_brutoS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.norma_bruto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.hK_explicita' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m6.857s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13NormaAssinada: coluna_brutoS, norma_bruto, hK_explicita = hipotese hK de momento_medio_le), rc=0, axiomas padrao, sem sorry
+== H13Passeio.lean
+'H1Lichtman.DadosOp.TR_hist' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.011s
+rc=0
+== H13Vidas.lean
+'H1Lichtman.DadosOp.Passeio.memG_unico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Passeio.registro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Passeio.distAbs_Scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Passeio.S_eq_Scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.942s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +2 arquivos (H13Passeio: TR_hist; H13Vidas: vidas dos primos, memG, Scan, distAbs_Scan, S_eq_Scan), rc=0, axiomas padrao, sem sorry
+== H13Registros.lean
+'H1Lichtman.DadosOp.posE_mkA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.memH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.distAbs_de_distintos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.distintos_de_distAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.808s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13Registros: memH, valH_some, distAbs_de_distintos, distintos_de_distAbs), rc=0, axiomas padrao, sem sorry
+== H13Genuino.lean
+'H1Lichtman.DadosOp.prodTup_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.genuino' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.685s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13Genuino: prodTup_dvd, genuino), rc=0, axiomas padrao, sem sorry
+== H13Bijecao.lean
+'H1Lichtman.DadosOp.phi_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.phi_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.memG_memorias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.phi_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.momento_verd_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.traco_momento' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.250s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13Bijecao: phi_eq, phi_inj, phi_surj, momento_verd_eq, traco_momento = item (c)), rc=0, axiomas padrao, sem sorry
+== H13BijecaoGeral.lean
+'H1Lichtman.DadosOp.ini_geral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.transM_KwL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.phiG_can' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.momento_geral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m7.885s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13BijecaoGeral: momento_geral_eq para qualquer peso de nascimento), rc=0, axiomas padrao, sem sorry
+== H13CruaRefinada.lean
+'H1Lichtman.DadosOp.linha_transKI0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.coluna_transKS0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_escolhasS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.coluna_brutoSany' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.norma_bruto2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.hK_explicita2' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.965s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13CruaRefinada: linha_transKI0, coluna_transKS0, coluna_brutoSany, norma_bruto2, hK_explicita2 = hK com a crua sem o fator (1+B)^k), rc=0, axiomas padrao, sem sorry
+== H13CoordRel.lean
+'H1Lichtman.rV_gV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.bomL_gV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.mobR_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.detN_relV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.y_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.731s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13CoordRel: gV/relV inversas, detN_relV = -det relativo, x_tau, y_tau, rV_gV = r transportado por Mobius mod 1, mobR_sub, bomR periodico, bomL_gV), rc=0, axiomas padrao, sem sorry
+== H13Criticos.lean
+'H1Lichtman.DadosOp.bomR_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.card_critVals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.mem_critVals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.celulas_ponto' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.625s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13Criticos: lt_const/le_const, fam1/fam2/famB, bomR_const = testes constantes entre pontos criticos, critVals e card_critVals, celulas_ponto), rc=0, axiomas padrao, sem sorry
+== H13ContaCelulas.lean
+'H1Lichtman.cnt_H_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cnt_F_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_eq_discr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.discr_celulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.discr_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.837s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13ContaCelulas: cnt/discr, Cor101 semiaberta cnt_H_abs, cnt_F_le, soma_eq_discr, discr_celulas = particao em K celulas de r), rc=0, axiomas padrao, sem sorry
+== H13CelulaRegular.lean
+'H1Lichtman.fora' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.dentro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cobre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.larguras' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m8.388s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13CelulaRegular: fbox, caixas externa/interna, fora, dentro, cobre (4 faixas), larguras <= 16384 W/K + 64 W/(A B0)), rc=0, axiomas padrao, sem sorry
+== H13CotasCelula.lean
+'H1Lichtman.faixa_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.externa_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.celula_boa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.celula_ruim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.celula_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.faixa_le'' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m9.612s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13CotasCelula: faixa_le, externa_abs <= 4E, celula_ruim, celula_Z, celula_boa <= 12E + 120 pi A B0 larg (6/pi^2)/K), rc=0, axiomas padrao, sem sorry
+== H13MediaPasseio.lean
+'H1Lichtman.conta_B1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_B2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.media_passeio' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m6.483s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13MediaPasseio: conta_B1, conta_B2, media_passeio = Prop 10.2 para um passeio relativo: |discr| <= K(12E + 120 pi A B0 larg (6/pi^2)/K) + nRuins (30 pi A B0 (6/pi^2)/K + 2E)), rc=0, axiomas padrao, sem sorry
+== H13CoordRel.lean
+'H1Lichtman.rV_gV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.bomL_gV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.mobR_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.detN_relV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.y_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.460s
+rc=0
+== H13MediaPasseio.lean
+'H1Lichtman.conta_B1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_B2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.media_passeio' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m6.646s
+rc=0
+--- 14/12/2026: correcao de nome: H13CoordRel passa a importar H13Determinante (detZ identico) em vez de definir detZ; recompilados H13CoordRel, H13Criticos, H13ContaCelulas, H13CelulaRegular, H13CotasCelula, H13MediaPasseio, todos rc=0
+== H13FatorPasseio.lean
+'H1Lichtman.DadosOp.pend_passeioL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.promo_passeioL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.PsiG_fator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.KwL_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.PsiG1_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.820s
+rc=0
+--- 14/12/2026 (pedido "continue ate terminar"): +1 arquivo (H13FatorPasseio: pendS/promoS pelo esqueleto, pend_passeioL, promo_passeioL, PsiG_fator = PsiG bw = PsiG 1 * NasG bw, KwL_eq, PsiG1_eq), rc=0, axiomas padrao, sem sorry
+== H13Nascimentos.lean
+'H1Lichtman.DadosOp.NasG_born' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.born_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.NasG_verd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.divP_psH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.uH_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	6m16.779s
+rc=0
+--- 14/12/2026 (pedido "continua"): +1 arquivo (H13Nascimentos: NasG_born, born_inj, NasG_verd, NasG_medio, divP_psH, prod_psH, psH_primo, uH_prim), rc=0, axiomas padrao, sem sorry
+== H13PsiRelativo.lean
+'H1Lichtman.DadosOp.PsiG1_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.prod_testes' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.119s
+rc=0
+--- 14/12/2026 (pedido "continua"): +1 arquivo (H13PsiRelativo: CH, promoZ, PsiG1_rel = Psi1 = [testes em M_j(r)] * CH), rc=0, axiomas padrao, sem sorry
+== H13Reindexa.lean
+'H1Lichtman.DadosOp.ponto_fibra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_relativa' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.968s
+rc=0
+--- 14/12/2026 (pedido "continua"): +1 arquivo (H13Reindexa: ponto_rel, relW_inj, ponto_fibra, soma_relativa = soma sobre bases e passeios = soma sobre passeios relativos de C_H * discr_H), rc=0, axiomas padrao, sem sorry
+== H13MediaBases.lean
+'H1Lichtman.DadosOp.w2_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.media_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.565s
+rc=0
+--- 14/12/2026 (pedido "continua"): +1 arquivo (H13MediaBases: inclinacao, KwTZ_det, CH_ne, w2_cota |w_j2| <= 4608 N D Y, media_bases = ITEM (d) FECHADO: ||soma nas bases (Psi_verd - Psi_medio)|| <= soma_H ||C_H|| cotaH), rc=0, axiomas padrao, sem sorry
+== H13H96Reducao.lean
+'H1Lichtman.DadosOp.h96_reducao' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m6.154s
+rc=0
+--- 14/12/2026 (pedido "continua"): +1 arquivo (H13H96Reducao: h96_reducao = kappa T_R <= soma nas bases ||momento medio|| + kappa soma_H ||C_H|| cotaH), rc=0, axiomas padrao, sem sorry
+== H13H96Explicita.lean
+'H1Lichtman.DadosOp.momento_medio_explicito' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.h96_explicita' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.132s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13H96Explicita: momento_medio_explicito, h96_explicita = kappa T_R <= #base cotaMom + kappa soma_H ||C_H|| cotaH), rc=0, axiomas padrao, sem sorry
+== H13CotaUniforme.lean
+'H1Lichtman.DadosOp.cotaH_le_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.415s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13CotaUniforme: cotaH_le_U, nRuins_le, errC_mono), rc=0, axiomas padrao, sem sorry
+== H13RetaCelula.lean
+'H1Lichtman.DadosOp.reta_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.piso_separa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.tau_cel' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m8.196s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13RetaCelula: reta_det, piso_separa, celH, tau_cel), rc=0, axiomas padrao, sem sorry
+== H13SomaCH.lean
+'H1Lichtman.DadosOp.soma_CH' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.713s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13SomaCH: CH_norm_le, codH_inj, soma_CH = soma_H ||C_H|| <= (K+1) soma_{t,g} prod_e 513 soma_n ||K||, sem o fator #base), rc=0, axiomas padrao, sem sorry
+== H13H96Uniforme.lean
+'H1Lichtman.DadosOp.h96_uniforme' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.417s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13H96Uniforme: h96_uniforme = kappa T_R <= #base cotaMom + kappa cotaU (K+1) soma_{t,g} prod_e 513 soma_n ||K||), rc=0, axiomas padrao, sem sorry
+== H13SomaDet.lean
+'H1Lichtman.DadosOp.soma_multiplos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.soma_n_KwTZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.207s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13SomaDet: soma_multiplos, kerA, HsC, soma_n_KwTZ = soma_n ||K(-n)|| <= kerA HsC), rc=0, axiomas padrao, sem sorry
+== H13Caminhos.lean
+'H1Lichtman.DadosOp.soma_tuplas' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.953s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13Caminhos: soma_cons, caminho_le, caminho_le_card, soma_tuplas = soma_{t,g} prod_e 513 soma_n ||K|| <= #Tup (513 HsC rho)^N sob linha de kerA <= rho), rc=0, axiomas padrao, sem sorry
+== H13CotaPi.lean
+'H1Lichtman.DadosOp.cotaH_le_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m8.024s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13CotaPi: errC_le_pi, cotaV, cotaH_le_pi = cotaH <= pi_H cotaV). NOTA: cotaH_le_U/h96_uniforme limitam pi_H por 1 e perdem os pesos de nascimento; a soma de linha de kerA sem esses pesos e grande; proximo: Sigma_H ||C_H|| pi_H com estados de memoria. rc=0, axiomas padrao, sem sorry
+== H13NascMemoria.lean
+'H1Lichtman.DadosOp.pi_le_nasW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.born_inj_HH' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.927s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13NascMemoria: fcD, depSet, nasW, pi_le_nasW, born_inj_HH), rc=0, axiomas padrao, sem sorry
+== H13SomaCHPi.lean
+'H1Lichtman.DadosOp.soma_CH_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.943s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13SomaCHPi: soma_CH_pi = soma_H ||C_H|| pi_H <= (K+1) soma_{t,g} nasW prod_e 513 soma_n ||K||), rc=0, axiomas padrao, sem sorry
+== H13CaminhosMemoria.lean
+'H1Lichtman.DadosOp.soma_nas_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.735s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13CaminhosMemoria: Sst, Qst, soma_nas_estados, soma_nas_le = soma_{t,g} nasW prod 513 soma_n ||K|| <= (soma_Tup prod 1/(t+1)) (513 HsC rhoM)^N sob linha com memoria), rc=0, axiomas padrao, sem sorry
+== H13LinhaMemoria.lean
+'H1Lichtman.DadosOp.linha_memoria' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.334s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13LinhaMemoria: pesoT_cota, linha_memoria = linha com memoria <= prod (1 + Bm/V_i)), rc=0, axiomas padrao, sem sorry
+== H13H96Pi.lean
+'H1Lichtman.DadosOp.h96_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.922s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13H96Pi: h96_pi = kappa T_R <= #base cotaMom + kappa cotaV (K+1) (soma_Tup prod 1/(t+1)) (513 HsC prod(1+2Rk/V_i))^{2R}), rc=0, axiomas padrao, sem sorry
+== H13CotasDados.lean
+'H1Lichtman.DadosOp.famB_cotas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Pmax_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m8.189s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13CotasDados: prod_psH_le, massa_inicial, famB_cotas, Pmax_exp), rc=0, axiomas padrao, sem sorry
+== H13H96Dados.lean
+'H1Lichtman.DadosOp.h96_dados' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.866s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13H96Dados: h96_dados = h96 so com parametros, P = e^{2 lambda_max}), rc=0, axiomas padrao, sem sorry
+== H13H96Final.lean
+'H1Lichtman.DadosOp.momento_medio_explicitoT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.h96_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.758s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13H96Final: CORRECAO truncamento livre Nt na aresta limpa (Nt = 2R tornava hdelta impossivel para Y grande); momento_medio_explicitoT, termo_H_dados, h96_final), rc=0, axiomas padrao, sem sorry
+== H13Vi.lean
+'H1Lichtman.DadosOp.prod_fator_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.V_cotas' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.339s
+rc=0
+--- 14/12/2026 (pedido "continue"): +1 arquivo (H13Vi: Vi_ge 1/3 <= V_i, Vi_le V_i <= 1, prod_fator_le, V_cotas; Mertens explicito da cota do vazamento), rc=0, axiomas padrao, sem sorry
+== H13Suporte.lean
+'H1Lichtman.Dados.SminPrim_eq_zero_of_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Dados.escala_de_Smin' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.051s
+rc=0
+--- 14/12/2026 (pedido continue): +1 arquivo (H13Suporte: SminPrim_eq_zero_of_eta, escala_de_Smin: SminPrim nao nulo so para e^{L^alpha}/4 < Y <= e^{2L^beta}), rc=0, axiomas padrao, sem sorry
+== H13MomSimples.lean
+'H1Lichtman.card_basePts_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cotaMomT_simples' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.614s
+rc=0
+--- 14/12/2026 (pedido continue): +1 arquivo (H13MomSimples: card_basePts_le, cotaMomT_simples = 3 r0 (Z^2 Gamma)^r0 eps^(R-r0) + 3(Z+1) Gamma^(2R) (Z^2 Delta)^r0), rc=0, axiomas padrao, sem sorry
+== H13NormasL.lean
+'H1Lichtman.DadosOp.Rcru_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Ccru_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.rhoBruto2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.rhoMaior_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.rhoLimpa_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m7.326s
+rc=0
+--- 14/12/2026 (pedido continue): +1 arquivo (H13NormasL: Hs_le, Rcru_le, Ccru_le, rhoBruto2_le, CntR_le, rhoMaior_le, rhoLimpa_le em potencias de L e B), rc=0, axiomas padrao, sem sorry
+== H13CblocoY.lean
+'H1Lichtman.Cbloco_div_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m10.239s
+rc=0
+--- 14/12/2026 (pedido continue): +1 arquivo (H13CblocoY: Cbloco_div_le, Cbloco/Y em termos de Y^(-1/5), 1/(Q+1), (N/Y)(1+ln N), 1/Xi), rc=0, axiomas padrao, sem sorry
+== H13AssintFerr.lean
+'H1Lichtman.ev_pot_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_pot_le_pot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_log_le_pot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_pot_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.899s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13AssintFerr: ev_pot_le_exp, ev_pot_le_pot, ev_log_le_pot, ev_const_le_pot, ev_pot_exp_neg), rc=0, axiomas padrao, sem sorry
+== H13Prop91H96.lean
+'H1Lichtman.DadosOp.h96_escala' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.prop91_h96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.pot_R_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.957s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13Prop91H96: delta96, h96_escala, prop91_h96 = Prop 9.1 sem a hipotese h96 (so LemaA1 + dados), pot_R_le), rc=0, axiomas padrao, sem sorry
+== H13MomL.lean
+'H1Lichtman.termo1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.termo2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.cotaMomT_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.928s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13MomL: termo1_le, termo2_le, cotaMomT_L: 256 cotaMomT <= (2/3) L^(-2 R A1)), rc=0, axiomas padrao, sem sorry
+== H13TermoR.lean
+'H1Lichtman.DadosOp.cotaV_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.delta96_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.termoR_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m11.140s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13TermoR: tau0, cotaV_eq, delta96_le, termoR_le: parcela T_R por escala <= 48 V^2 Bb^2 Y M (N+1) L^(-A1)), rc=0, axiomas padrao, sem sorry
+== H13Num.lean
+'H1Lichtman.DadosOp.num1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.numPar_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.num2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.524s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13Num: num1_le, numPar_le, num2_le: Nb explicito), rc=0, axiomas padrao, sem sorry
+== H13Lado.lean
+'H1Lichtman.card_primeFactors_le_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.wP_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.omega_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.Sb_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.E_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.card_Tup_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.card_Afam_le_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.234s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13Lado: card_primeFactors_le_log, wP_le, omega_le, Sb_le, E_ok, card_Tup_le, card_Afam_le_S), rc=0, axiomas padrao, sem sorry
+== H13Tau.lean
+'H1Lichtman.DadosOp.tau_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m16.294s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13Tau: tau_le, (K'+1) W^(2R) tau0 <= G^2 (24 C G/kappa + 120(16384 G/kappa + 64 w) + G(30/kappa + 2 C G/kappa^2))), rc=0, axiomas padrao, sem sorry
+== H13EpsGamma.lean
+'H1Lichtman.Cbloco_div_le'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.rho2T_le_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.rhoc2T_le_Gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.518s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13EpsGamma: Cbloco_div_le', rho2T_le_eps, rhoc2T_le_Gamma), rc=0, axiomas padrao, sem sorry
+== H13Escala1.lean
+'H1Lichtman.soma_lam_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Y_fatos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.DadosOp.nuP_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.770s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13Escala1: soma_lam_le, Y_fatos, nuP_le), rc=0, axiomas padrao, sem sorry
+== H13Partes.lean
+'H1Lichtman.parte_T1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.parte_T2' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m7.033s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13Partes: parte_T1, parte_T2 relativas a Y M N), rc=0, axiomas padrao, sem sorry
+== H13Regime.lean
+real	0m4.358s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13Regime: definicoes Rg.* e estrutura Regime das desigualdades em L), rc=0, sem sorry
+== H13Escala.lean
+'H1Lichtman.DadosOp.menores_escala' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	1m33.670s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13Escala: menores_escala = SminPrim <= M N 2^j L^(-A) numa escala fixa, sob LemaA1 + Regime(L)), rc=0, axiomas padrao, sem sorry
+== H13RegimeA.lean
+'H1Lichtman.ev_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_r0_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_ZΔ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m9.463s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13RegimeA: pisos R, nA, r0, E; ev_z, ev_N2, ev_R1, ev_r2, ev_cr, ev_r0L, ev_Z, ev_ZDelta, ev_big), rc=0, axiomas padrao, sem sorry
+== H13RegimeB.lean
+'H1Lichtman.ev_Rc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_RC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_B1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_E1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_CB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_M1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_T3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_T1' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m10.584s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13RegimeB: ev_Rc, ev_RC, ev_B1, ev_E1, ev_CB, ev_M1, ev_T3, ev_T1), rc=0, axiomas padrao, sem sorry
+== H13RegimeC.lean
+'H1Lichtman.ev_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_lin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gAf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gTup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gκV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gSb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_g18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gW0' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m9.009s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13RegimeC: ev_dom, ev_lin, ev_gV, ev_gAf, ev_gTup, ev_gkV, ev_gSb, ev_g18, ev_gW0), rc=0, axiomas padrao, sem sorry
+== H13RegimeD.lean
+'H1Lichtman.ev_gPP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gNb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_gFQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m17.745s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13RegimeD: e0_le, fatos_T, ev_gPP, ev_gW, ev_gNb, ev_gFQ), rc=0, axiomas padrao, sem sorry
+== H13RegimeE.lean
+'H1Lichtman.ev_ce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.ev_T2' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m17.207s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13RegimeE: ev_ce, ev_tau, ev_T2), rc=0, axiomas padrao, sem sorry
+== H13Menores.lean
+'H1Lichtman.ev_Regime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.menores_de_lemaA1' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m7.453s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H13Menores: ev_Regime, menores_de_lemaA1 = MenoresReduzida a partir do Lema A.1 de LWW; FECHA a sub-etapa 1.3), rc=0, axiomas padrao, sem sorry
+== H1GRHA1.lean
+'H1Lichtman.bilinear_de_GRH_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gemeos_de_GRH_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.assintotica_de_GRH_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.692s
+rc=0
+--- 14/12/2026 (pedido continue / acelerar): +1 arquivo (H1GRHA1: bilinear_de_GRH_A1, gemeos_de_GRH_A1 = EHLonga c + GRH + LemaA1 + BVMoebius => gemeos, assintotica_de_GRH_A1); antes: renomeado intInd_cont -> intInd_contA em H1ArcoA (copia em backup_14dez/) e recompilados H1ArcoA + 19 dependentes ate H1GRHProp81, todos rc=0, axiomas padrao; rc=0, sem sorry
+== recompilacao 14/12/2026 (intInd_cont -> intInd_contA em H1ArcoA; copia anterior em backup_14dez/H1ArcoA.lean):
+   H1ArcoA rc=0
+   H1ArcoB rc=0
+   H1ArcoC rc=0
+   H1ArcoD rc=0
+   H1ArcoE rc=0
+   H1ArcoF rc=0
+   H1LadoD rc=0
+   H1LadoC2 rc=0
+   H1LadoC3 rc=0
+   H1Intervalos rc=0
+   H1ArcoTotal rc=0
+   H1CotaB rc=0
+   H1Janelas rc=0
+   H1Janelas2 rc=0
+   H1MaioresA rc=0
+   H1MaioresB rc=0
+   H1MaioresC rc=0
+   H1MaioresD rc=0
+   H1Maiores rc=0
+   H1GRHProp81 rc=0

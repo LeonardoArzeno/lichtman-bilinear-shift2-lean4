@@ -1,0 +1,63 @@
+== H1GRHBase.lean
+'H1Lichtman.GRH.LFunction_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.char_eq_primitivo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.tsum_rpow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_LFunction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_inv_LFunction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.058s
+rc=0
+== H1GRHCresc.lean
+'H1Lichtman.norm_soma_char_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.serieA_eq_LFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_LFunction_faixa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.G1_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.G1_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_G1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.877s
+rc=0
+== H1GRHLog.lean
+'H1Lichtman.existe_log_bola' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bc_bola' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.inv_dentro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.tres_circulos' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.365s
+rc=0
+== H1GRHInversa.lean
+'H1Lichtman.inv_L_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Zf_eq_LSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.differentiableOn_Zf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.Zf_compacto' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m6.957s
+rc=0
+== H1GRHEuler.lean
+'H1Lichtman.differentiableOn_Ez' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_Ez_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.prod_real_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.532s
+rc=0
+== H1GRHEuler2.lean
+'H1Lichtman.LSeries_nuZ_chi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.LSeries_nuZ_chi_Zf' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.976s
+rc=0
+== H1GRHMellin.lean
+'H1Lichtman.mellin_peso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.norm_pesoM_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.inversao_peso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.representacao' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.850s
+rc=0
+== H1GRHRet.lean
+'H1Lichtman.soma_suave_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m11.495s
+rc=0
+== H1GRHProp81.lean
+'H1Lichtman.soma_aspera_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.prop81_de_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.maiores_de_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bilinear_de_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gemeos_de_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.assintotica_de_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m18.087s
+rc=0
+FIM

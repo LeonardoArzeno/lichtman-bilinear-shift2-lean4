@@ -1,0 +1,5 @@
+modulos/
+*.olean
+*.ilean
+*.aux
+*.log.tmp
