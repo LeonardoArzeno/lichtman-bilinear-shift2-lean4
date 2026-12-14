@@ -1,0 +1,357 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage[margin=2.3cm]{geometry}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\lean}[1]{\texttt{#1}}
+\newcommand{\us}{\_\allowbreak}
+\newcommand{\EHL}{\mathrm{EHL}}
+\newcommand{\Hb}{\mathrm{H1}}
+\newcommand{\Hm}{\mathrm{H2}}
+\newcommand{\GRH}{\mathrm{GRH}}
+\newcommand{\AU}{\mathrm{A.1}}
+\newcommand{\SG}{\mathfrak{S}}
+\newcommand{\Maj}{\mathfrak{M}}
+\newcommand{\Min}{\mathfrak{m}}
+
+\title{\textbf{Lichtman's Bilinear Estimate at Shift~$2$ in Lean~4, from GRH and Lemma~A.1 of L\"u--Wang--Wu, with Twin Primes under a Long Elliott--Halberstam Hypothesis}}
+
+\author{Leonardo Arzeno\thanks{ORCID: \texttt{0009-0006-0536-4673}. The Lean~4 sources accompany this preprint: folder \texttt{h1\_lichtman} (162 files, $46\,556$ lines, $1\,435$ theorems), with the folders \texttt{eh\_longa} and \texttt{cota\_vazamento} of \cite{LB}, all compiled from scratch in one run (\texttt{compila\_tudo.log}). No \texttt{sorry}; standard axioms only. Zenodo, all versions: \href{https://doi.org/10.5281/zenodo.25206945}{doi:10.5281/zenodo.25206945} (version~1.0.0, the Lean sources alone: \href{https://doi.org/10.5281/zenodo.25206946}{doi:10.5281/zenodo.25206946}); GitHub: \texttt{LeonardoArzeno/lichtman-bilinear-shift2-lean4}.}}
+
+\date{December 14, 2026}
+
+\begin{document}
+\maketitle
+\emergencystretch=3em
+
+\begin{abstract}
+In \cite{LB} the leak bound for the twin-prime sum was proved in Lean~4 under two explicit hypotheses, one of which, (H1), is the shift-$2$ form of the bilinear estimate that J.~D.~Lichtman obtains in Sections~6--11 of arXiv:2611.28392 from his Lemma~6.2 and Propositions~8.2 and~9.1. Here (H1) is derived in Lean~4 from two other hypotheses: the generalized Riemann hypothesis for primitive Dirichlet characters, and Lemma~A.1 of L\"u, Wang and Wu (arXiv:2610.20242), an equidistribution estimate for primitive vectors and their $\mathrm{SL}_2(\mathbb Z)$ completions modulo a squarefree integer. The derivation follows Lichtman at shift~$2$: the decomposition of Section~6 with Lemma~9.2; Proposition~8.1 from GRH, by a contour argument with the rough part of the Euler product written out; Proposition~8.2 from Proposition~8.1; and Proposition~9.1 from Lemma~A.1, through Corollary~10.1, the trace of a transfer operator, the walks with memory and the collision rank of Section~11, and an explicit choice of all parameters as functions of $L=\log x$. Combined with the dials and the leak bound of \cite{LB}, this gives in Lean: for $0<c<1/6$, a long Elliott--Halberstam hypothesis $\EHL(c)$, GRH, Lemma~A.1 and Bombieri--Vinogradov for $\mu$ imply $\sum_{n\le N}\Lambda(n)\Lambda(n+2)=\SG N+o(N)$ and that there are infinitely many twin primes. The development adds $162$ files and $1\,435$ theorems to the $35$ files of \cite{LB}; all $197$ files compile from scratch, with no \texttt{sorry} and only the standard axioms. GRH and $\EHL(c)$ are open; Lemma~A.1 and Bombieri--Vinogradov for $\mu$ are published results whose proofs are not formalized here; the preprints of Lichtman and of L\"u--Wang--Wu are not refereed. The Lean code and this text were written with the AI assistant Claude (Anthropic); see Section~\ref{sec:ai}.
+\end{abstract}
+
+\section{Introduction}
+
+Throughout, $\Lambda$ is the von Mangoldt function, $\mu$ the M\"obius function, $e(t)=e^{2\pi it}$, $x$ is a large real number and $L=\log x$, and
+\[
+\SG=2\prod_{p>2}\Bigl(1-\frac{1}{(p-1)^2}\Bigr)=1.3203\ldots
+\]
+In \cite{LB} the twin-prime sum is split exactly, for every cut $h$, into the \emph{dials} and the \emph{leak},
+\[
+\sum_{n\le N}\Lambda(n)\Lambda(n+2)=\sum_{n\le N}\Lambda(n)\,g_{\log-h}(n+2)+\sum_{n\le N}\Lambda(n)\,g_h(n+2),\qquad g_h=h*\mu,
+\]
+and it is proved in Lean~4 that, for the cut $h_N(k)=\log k\cdot\chi(\log k/(\log(N+2))^c)$ with $0<c<1/6$, the dials are $\SG N+o(N)$ under a long Elliott--Halberstam hypothesis $\EHL(c)$, and the leak is $o(N)$ under two hypotheses $\Hb$ and $\Hm$. $\Hm$ is Bombieri--Vinogradov for $\mu$ with weight $\tau_4$. $\Hb=\Hb(\alpha,\beta,\zeta)$ is a bilinear estimate (Definition~\ref{def:H1}); it is the shift-$2$ form of the estimate that Lichtman \cite{Li} obtains from his Lemma~6.2 and Propositions~8.2 and~9.1, the transfer from shift~$1$ to shift~$2$ being written in \cite[Section~3]{P11}. This note derives $\Hb$ in Lean.
+
+\subsection{Results}
+
+The Lean propositions $\GRH$, $\AU(C_1)$ (\lean{LemaA1}), $\EHL(c)$ and $\Hm$ are stated in Section~\ref{sec:defs}. Every statement below is a Lean theorem whose name is given in the heading.
+
+\begin{theorem}[Major arcs; \lean{prop81\us de\us GRH}, \lean{maiores\us de\us prop81}, \lean{maiores\us de\us GRH}]\label{thm:maj}
+Let $0<\zeta<1$ and assume $\GRH$. Then Lichtman's Proposition~$8.1$ holds in the form \lean{Prop81 $\zeta$} of Definition~\ref{def:P81}, and for $0<\alpha$ and $\beta<1$ the major-arc estimate $\lean{MaioresArcos}\ \alpha\ \beta\ \zeta\ \eta_0$ of Definition~\ref{def:arcs} holds, where $\eta_0$ is the smooth dyadic partition of unity of Section~\ref{sec:defs}.
+\end{theorem}
+
+\begin{theorem}[Minor arcs; \lean{menores\us de\us lemaA1}]\label{thm:min}
+Let $0<\alpha<\beta<1/2$ and $\beta<\zeta$, let $\eta$ be a dyadic partition of unity, let $C_1\ge0$, and assume $\AU(C_1)$. Then the minor-arc estimate $\lean{MenoresReduzida}\ \alpha\ \beta\ \zeta\ \eta$ of Definition~\ref{def:arcs} holds; it is Lichtman's Proposition~$9.1$ in his reduced form $(9.4)$, at shift~$2$.
+\end{theorem}
+
+\begin{theorem}[$\Hb$; \lean{bilinear\us de\us arcos}, \lean{bilinear\us de\us GRH\us A1}]\label{thm:H1}
+The two arc estimates imply $\Hb(\alpha,\beta,\zeta)$ for $0<\alpha$, $\beta<1$. Consequently, if $0<\alpha<\beta<1/2$, $\beta<\zeta<1$, $C_1\ge0$, and $\GRH$ and $\AU(C_1)$ hold, then $\Hb(\alpha,\beta,\zeta)$ holds.
+\end{theorem}
+
+\begin{corollary}[\lean{gemeos\us de\us GRH\us A1}, \lean{assintotica\us de\us GRH\us A1}]\label{cor:twins}
+Let $0<c<1/6$ and $C_1\ge0$, and assume $\EHL(c)$, $\GRH$, $\AU(C_1)$ and $\Hm$. Then
+\begin{enumerate}
+\item for every $\varepsilon>0$ and all large $N$, $\bigl|\sum_{n\le N}\Lambda(n)\Lambda(n+2)-\SG N\bigr|\le\varepsilon N$;
+\item for every $M$ there is a prime $p\ge M$ such that $p+2$ is prime.
+\end{enumerate}
+\end{corollary}
+
+Corollary~\ref{cor:twins} is Theorem~\ref{thm:H1} with $(\alpha,\beta,\zeta)=(c+\delta,\frac12-\delta,\frac34)$, $\delta=(1/6-c)/2$, fed into the corollaries of \cite{LB} (Section~\ref{sec:cor}).
+
+\subsection{Context}
+
+\paragraph{Previous record.} \cite{LB} (version~1.1.0) contains the identity above, the dials, the leak bound under $\Hb$ and $\Hm$, and the twin-prime corollaries under $\EHL(c)$, $\Hb$ and $\Hm$. This note replaces the hypothesis $\Hb$ by $\GRH$ and $\AU(C_1)$; the folders \texttt{eh\_longa} and \texttt{cota\_vazamento} of \cite{LB} are used unchanged.
+
+\paragraph{Lichtman's paper.} Lichtman \cite{Li} proves $\sum_{n\le x}\mu(n)\mu(n+1)\ll_\varepsilon x(\log x)^{-1+\varepsilon}$; the bilinear estimate behind $\Hb$ is the bound $\mathcal S_Y\ll_A XYL^{-A}$ for the sum $\mathcal S_Y$ of \cite[(6.11)]{Li}, which he obtains in Sections~6--11 from Lemma~6.2 (pairs sharing a chosen prime) and Propositions~8.2 and~9.1 (major and minor arcs). His Proposition~8.1 is \cite[Proposition~2.2 and (2.11)]{LWW} (with $\zeta$ in place of $0.24$ and $D\le3x$ in place of $D\le2x$), a $z$-rough adaptation of \cite[Lemma~3.9(ii)]{MSTT} whose cancellation comes from the zero-free region of Vinogradov--Korobov; here Proposition~8.1 is derived from $\GRH$ instead. His Corollary~10.1 follows from the joint equidistribution estimate \cite[Lemma~A.1]{LWW}, which L\"u, Wang and Wu prove in their Appendix~A as a version of the root-counting estimate \cite[Lemma~3.3]{OAI} with an explicit error term for every squarefree modulus; that statement is the hypothesis $\AU(C_1)$ here. Sections~9--11 of \cite{Li} refine the determinant framework of \cite{OAI} and \cite{LWW}.
+
+\paragraph{L\"u--Wang--Wu.} The main theorem of \cite{LWW} is $\sum_{p\le x}\mu(p+2)=o(\pi(x))$. This note uses from \cite{LWW} only Lemma~A.1 and, as a reading aid, the exposition of \cite[Sections~4--5]{LWW}; their main theorem is not used.
+
+\paragraph{What is not done.} $\GRH$ is a hypothesis: its Lean statement is that of \lean{OAI.\allowbreak NumberTheory.\allowbreak GRH.\allowbreak generalized\us riemann\us hypothesis} in \cite{OAImath}, and no proof of it is compiled here. Lemma~A.1 of \cite{LWW} and Bombieri--Vinogradov for $\mu$ are not formalized. The identification of the Lean propositions with the statements of \cite{Li} and \cite{LWW} is a reading of the sources (Section~\ref{sec:status}).
+
+\section{The statements}\label{sec:defs}
+
+\subsection{The data of a box}
+Fix $\alpha,\beta,\zeta$. Following \cite[Sections~3--4]{Li}, put
+\[
+\lambda_j=2^{j-1}L^{\alpha},\quad \mathcal P_j=\{p\ \text{prime}:\ e^{\lambda_j}<p\le e^{2\lambda_j}\},\quad B(x)=\Bigl\lfloor\frac{(\beta-\alpha)\log L}{\log 2}\Bigr\rfloor,\quad z=\exp(L^{\zeta}),
+\]
+let $R_z(n)=1$ if every prime factor of $n\ge1$ exceeds $z$ and $R_z(n)=0$ otherwise, and $\nu=\mu R_z$ (\lean{lam}, \lean{Pint}, \lean{nB}, \lean{zz}, \lean{Rz}, \lean{nuZ}). For $J\subseteq\{1,\dots,B(x)\}$ let $\mathcal A_J$ be the set of choices $f$ of a prime $f(j)\in\mathcal P_j$ for each $j\in J$, and $a_f=\prod_{j\in J}f(j)$. A \emph{box} is given by $\eta:\mathbb R\to\mathbb R$, $Y>0$, integer intervals $I_1=(u_1,v_1]$, $I_2=(u_2,v_2]$ and $b:\mathbb N\to\mathbb R$ (the Lean structure \lean{Dados}); put
+\[
+T_q(f)=\sum_{\substack{(m,n)\in I_1\times I_2\\ mn+2=a_fq}}\eta(a_f/Y)\,\nu(m)\,b(n),\qquad S_Y(q)=\sum_{f\in\mathcal A_J}T_q(f)
+\]
+(\lean{Tq}, \lean{SY\us eq}). A function $\eta$ is a \emph{dyadic partition of unity} (\lean{ParticaoUnidade}) if $\eta\ge0$, $\eta(t)=0$ for $t\notin[1,4]$, and $\sum_{j\in\mathbb Z}\eta(a/2^j)=1$ for every $a>0$. The function $\eta_0(t)=S(\log_2t)-S(\log_2t-1)$ for $t>0$, $\eta_0(t)=0$ for $t\le0$, with $S$ Mathlib's \lean{Real.smoothTransition}, is one (\lean{eta0\us particao}).
+
+\begin{definition}[$\Hb(\alpha,\beta,\zeta)$; \lean{BilinearLichtman}]\label{def:H1}
+There is a dyadic partition of unity $\eta$ such that for all $A,\delta,C>0$ there are $k\ge1$, $K\ge0$ and $x_0$ with the following property. For every $x\ge x_0$, every $J\subseteq\{1,\dots,B(x)\}$ with $|J|=k$ and $j'\ge j+3$ whenever $j<j'$ in $J$, all real $M,N\ge x^{\delta}$ with $x/4\le MN\le3x$, all $I_1\subseteq(M,2M]$ and $I_2\subseteq(N,2N]$, every $b$ with $|b(n)|\le L^C$, and every $j\in\mathbb Z$,
+\[
+\sum_{q=1}^{\lfloor4MN\rfloor+2}S_{2^j}(q)^2\ \le\ K\,MN\,2^{j}L^{-A}.
+\]
+\end{definition}
+
+\subsection{The arcs}
+For a box and $f,g\in\mathcal A_J$, $P=(m,n)$, $P'=(m',n')$ in $I_1\times I_2$ put
+\[
+w=\eta(a_f/Y)\nu(m)b(n)\,\eta(a_g/Y)\nu(m')b(n'),\qquad t=a_g\,mn-a_f\,m'n',
+\]
+so that $mn+2=a_fq$ and $m'n'+2=a_gq$ for a common $q$ exactly when $t+2a_g-2a_f=0$. With $\psi_1(u)=S(9-|u|)$, which is $1$ for $|u|\le8$, and the major arcs
+\[
+\Maj=\bigcup_{\substack{1\le q\le L^{A_0}\\ (j,q)=1}}\Bigl\{\theta:\ \Bigl|\theta-\frac jq\Bigr|\le\frac{2L^{A_0}}{Y}\Bigr\},\qquad \operatorname{meas}(\Maj\cap[0,1])\le\frac{16L^{3A_0}}{Y}
+\]
+(\lean{arcoMaior}, \lean{vol\us arcoMaior\us le}), define
+\[
+H^{\rm maj}=\psi_1(t/Y)\int_{[0,1]\cap\Maj}e\bigl(\theta(t+2a_g-2a_f)\bigr)\,d\theta,\qquad H^{\rm min}=\psi_1(t/Y)\int_{[0,1]\setminus\Maj}e\bigl(\theta(t+2a_g-2a_f)\bigr)\,d\theta
+\]
+(\lean{Hmaj}, \lean{Hmin}, \cite[(6.14)--(6.16)]{Li}). Let $S_{\rm maj}=\sum_{f,g}\sum_{P,P'}w\,H^{\rm maj}$, and let $S^{\rm prim}_{\rm min}$ be the same sum with $H^{\rm min}$, restricted to $(a_f,a_g)=1$, $(a_g,n')=1$ and $(a_f,n)=1$ (\lean{Smaj}, \lean{SminPrim}).
+
+\begin{definition}[\lean{MaioresArcos}, \lean{MenoresReduzida}]\label{def:arcs}
+$\lean{MaioresArcos}\ \alpha\ \beta\ \zeta\ \eta$: for all $A,A_0,\delta,C>0$ and $k\ge1$ there are $K\ge0$ and $x_0$ such that, in the range of Definition~\ref{def:H1} (with $Y=2^j$, the given $A_0$ and $L=\log x$), $\|S_{\rm maj}\|\le K\,MN\,2^jL^{-A}$.
+$\lean{MenoresReduzida}\ \alpha\ \beta\ \zeta\ \eta$: for all $A,\delta,C>0$ there are $A_0>0$, $k\ge1$, $K\ge0$ and $x_0$ such that, in the same range, $\|S^{\rm prim}_{\rm min}\|\le K\,MN\,2^jL^{-A}$.
+\end{definition}
+
+These are the bounds of \cite[Propositions~8.2 and~9.1]{Li} at shift~$2$, without the normalization $V^{-2}$ of \cite{Li}; since $V\le1$ (Section~\ref{sec:min}), his statements imply these.
+
+\subsection{The hypotheses}
+
+\begin{definition}[\lean{Prop81 $\zeta$}]\label{def:P81}
+For all $\delta,B,C,A>0$ there are $K\ge0$ and $x_0$ such that for $x\ge x_0$, $x^{\delta}\le D\le3x$, $(u,v]\subseteq[D,2D]$, $1\le q\le L^B$, every Dirichlet character $\chi$ modulo $q$ and $|t|\le x^C$,
+\[
+\Bigl|\sum_{u<d\le v}\mu(d)R_z(d)\,\chi(d)\,d^{-it}\Bigr|\le K\,D\,L^{-A},\qquad z=\exp(L^{\zeta}).
+\]
+\end{definition}
+
+This is \cite[(8.1)]{Li} with weight $w\equiv1$; the sign of $t$ is immaterial since the range of $t$ is symmetric.
+
+\begin{definition}[$\GRH$; \lean{GRH}]
+For every $q\ge1$ and every primitive Dirichlet character $\chi$ modulo $q$, every zero $s$ of $L(s,\chi)$ that is not a trivial zero has $\operatorname{Re}s=1/2$.
+\end{definition}
+
+\begin{definition}[$\AU(C)$; \lean{LemaA1 $C$}]
+For $A,B_0\ge2$, a squarefree $S\ge1$, $g_0\in\mathrm{SL}_2(\mathbb Z/S\mathbb Z)$ and intervals $[a_1,b_1],[a_2,b_2]\subseteq[1,16]$, $[a_3,b_3]\subseteq[0,1]$, let $N(g_0)$ be the number of coprime $u,v\ge1$ with $u/A\in[a_1,b_1]$, $v/B_0\in[a_2,b_2]$ whose normalized completion $g=\bigl(\begin{smallmatrix}u&c\\ v&d\end{smallmatrix}\bigr)\in\mathrm{SL}_2(\mathbb Z)$, $0\le c<u$, has $c/u\in[a_3,b_3]$ and $g\equiv g_0\pmod S$. Then
+\[
+\Bigl|N(g_0)-\frac{AB_0(b_1-a_1)(b_2-a_2)(b_3-a_3)}{\zeta(2)\,|\mathrm{SL}_2(\mathbb Z/S\mathbb Z)|}\Bigr|\le C\,AB_0\,S^2\min(A,B_0)^{-1/100}.
+\]
+\end{definition}
+
+This is \cite[Lemma~A.1, (A.1)]{LWW}, written with closed intervals. $\EHL(c)$ (\lean{EHLonga $c$}) is Bombieri--Vinogradov for primes in the class $-2$ up to level $x\exp(-(\log x)^c/2)$, and $\Hm$ (\lean{BVMoebius}) is $\sum_{q\le Q}\tau_4(q)\,|\sum_{n\le t(q),\,n\equiv a(q)}\mu(n)|\le KY(\log Y)^{-A}$ for $Q\le Y^{1/2}(\log Y)^{-B}$; both are stated in full in \cite[Section~2]{LB}.
+
+\section{Section~6 of Lichtman at shift~2}\label{sec:six}
+
+Let $Q_m\ge mn+2$ for all $(m,n)$ in the box. Expanding the square and inserting $1_{t+2a_g-2a_f=0}=H^{\rm maj}+H^{\rm min}$ (\lean{Hmaj\us add\us Hmin}), one obtains the exact identity (\lean{decomposicao})
+\[
+\sum_{q=1}^{Q_m}S_Y(q)^2=S_{\rm maj}+S^{\rm prim}_{\rm min}+E_{\rm raw}-E_{\rm maj}-E_{\rm np},
+\]
+where $E_{\rm raw}=\sum_{(a_f,a_g)\ne1}\sum_q T_q(f)T_q(g)$ collects the pairs of families sharing a chosen prime, $E_{\rm maj}$ is the major-arc part of those pairs, and $E_{\rm np}$ is the major-arc part of the coprime pairs with $(a_g,n')\ne1$ or $(a_f,n)\ne1$. The last term appears because of \cite[Lemma~9.2(i)]{Li} at shift~$2$ (\lean{lema92i}): if $a,b$ are odd and coprime and $b(mn+2)=a(rs+2)$, then $(b,s)=(a,n)=1$; so on the non-primitive coprime pairs the condition $t+2a_g-2a_f=0$ never holds and $H^{\rm min}=-H^{\rm maj}$ there.
+
+Let every prime of every $\mathcal P_j$, $j\in J$, exceed $P_p$, let $|b|\le B_b$ and $mn\le K$ on the box. Then (\lean{cota\us Eraw}, \lean{cota\us Emaj}, \lean{cota\us Enp}), for every $Q_0$ with $K^3\le Q_0^4$,
+\begin{align*}
+|E_{\rm raw}|&\le\frac{\lfloor4Y\rfloor^2B_b^2}{P_p}\cdot4\Bigl(\frac{K+2}{Y}(1+\log Q_0)^3+2Q_0(1+\log Q_0)^2\Bigr),\\
+\|E_{\rm maj}\|&\le\frac{\lfloor4Y\rfloor^2B_b^2}{P_p}\cdot\frac{16L^{3A_0}}{Y}\cdot19K(1+\log K)^3,\\
+\|E_{\rm np}\|&\le\lfloor4Y\rfloor^2B_b^2\cdot\frac{16L^{3A_0}}{Y}\cdot2|J|\cdot\frac{95}{2}\cdot\frac{K(1+\log K)^3}{\sqrt{P_p}};
+\end{align*}
+these are \cite[Lemma~6.2]{Li}, \cite[(6.13)]{Li} with \cite[(9.3)]{Li}, and \cite[Lemma~9.2(ii)]{Li} at shift~$2$; the first uses a bound for the second moment of the divisor function on the integers $aq-2$, the shift-$2$ form of \cite[(6.12)]{Li} (file \lean{H1Divisores}). Since $P_p\ge\lfloor\exp(L^{\alpha})\rfloor$ and $a_f\le\exp(2L^{\beta})$ (\lean{aProd\us le\us exp}), the three error terms are $O(MN\,Y\,L^{-A})$ for every $A$, and the two arc estimates give $\Hb$ (\lean{bilinear\us de\us arcos}): this is the first part of Theorem~\ref{thm:H1}. The scales $Y=2^j$ with $Y>\exp(2L^{\beta})$ contribute nothing, because $\eta(a_f/Y)=0$ there.
+
+\section{The major arcs}\label{sec:maj}
+
+\subsection{Proposition~8.2 from Proposition~8.1}
+The proof of \lean{maiores\us de\us prop81} follows \cite[Section~8]{Li} and \cite[Section~5]{LWW}, with the differences stated:
+\begin{enumerate}
+\item $|S_{\rm maj}|\le\operatorname{meas}(\Maj\cap[0,1])\cdot\sup_{\Maj}|I(\theta)|$, with $I$ the exponential sum of the box (\lean{H1ArcoA}).
+\item Multiplicative cells of ratio $1+\varepsilon$ in $a_g$, $m$ and $n$; the error of the cells is controlled by the counting of Section~\ref{sec:six} (\lean{H1Celulas}, \lean{H1ArcoB}--\lean{H1ArcoE}). \cite{LWW} uses a Fourier transform in two variables; here one variable is used.
+\item Fourier inversion of $\psi_1$, and the separation of the sides by the arithmetic--geometric mean inequality with a weight $\lambda$ (\lean{H1Fourier}, \lean{H1Separacao}, \lean{H1ArcoF}).
+\item Side $D$: the mean value theorem for Dirichlet polynomials of PaperLib (\lean{H1ValorMedio}, \lean{H1LadoD}).
+\item Side $C$: residue classes modulo $q$; large values of $\mathcal B=\sum_ga_g^{-it}$ through the power $\mathcal B^r$, $r=\lfloor8L^{1-\alpha}\rfloor+1$, with the discrete mean value theorem of PaperLib (\lean{H1PotenciaB}, \lean{H1GrandesValores}, \lean{H1Janela}, \lean{H1CotaB}) --- \cite{LWW} extracts a prime and uses large values of a prime polynomial; the energy of $N$ in few unit intervals, by duality, Kusmin--Landau and van der Corput's $k$-th derivative test of PaperLib (\lean{H1Dualidade}, \lean{H1Zeta}, \lean{H1Energia}); Proposition~8.1 by classes for $M$ (\lean{prop81\us classe}).
+\item Assembly with $\varepsilon=L^{-Q}$, $\lambda=L^{4Q}$, $\theta=L^{-4Q}$, $Q=A+9A_0+2C+6$, $K=\lceil4/\delta\rceil+2$, $T=x^3$ (\lean{H1Intervalos}, \lean{H1ArcoTotal}, \lean{H1Janelas}, \lean{H1Janelas2}, \lean{H1MaioresA}--\lean{H1MaioresD}).
+\end{enumerate}
+
+\subsection{Proposition~8.1 from GRH}
+The proof of \lean{prop81\us de\us GRH} (files \lean{H1GRHBase}--\lean{H1GRHProp81}):
+\begin{enumerate}
+\item $\GRH$ gives $L(s,\chi^*)\ne0$ for $\operatorname{Re}s>1/2$; by partial summation $|L(s,\chi)|\le q|s|(1+1/\sigma)$ for $\operatorname{Re}s>0$, and $(s-1)\zeta(s)$ is handled by continuation.
+\item A holomorphic logarithm on a disc, the Borel--Carath\'eodory lemma and the three-circles theorem give $|1/L(\sigma+iy,\chi^*)|\le\exp\bigl(M_1(\eta)\,M_3(\eta,q(|y|+3))^{\log8/\log(1/\eta)}\bigr)$ for $\sigma\ge1-\eta$ (\lean{inv\us L\us GRH}).
+\item The factor of the primes $\le z$: $E_z(w)=\prod_{p\le z}(1-\chi(p)p^{-w})^{-1}$ satisfies $|E_z|\le(1+\log z)^{26}$ when $\eta\log z\le1$, and $L(\mu R_z\chi,w)=E_z(w)\,L(\chi\mu,w)$ by the Euler products.
+\item A trapezoidal weight on $[u+\frac12,v+\frac12]$ with ramps of width $h$, its explicit Mellin transform, the bound $|\hat w(\sigma+iy)|\le16V^{\sigma+1}/(h(1+y^2))$, and Mellin inversion: $2\pi\sum_na(n)w(n)=\int L(a,2+iy)\hat w(2+iy)\,dy$.
+\item Cauchy's theorem on the rectangle $[1-\eta,2]\times[-T,T]$ with bounds on the edges and the tail: $|\sum_na(n)w(n)|\le8M V^{2-\eta}/h+32MV^3/(hT)$, $M$ the maximum of $|E_z/L|$ on the rectangle (\lean{soma\us suave\us le}).
+\item Assembly: $\chi\to\chi^*$ on $z$-rough integers ($q\le z$); $\eta=L^{-\zeta}$, so that $\eta\log z=1$; $T=x^3$, $h=DL^{-A}$; $M$ is a fixed power of $L$ and $D^{-\eta}\le\exp(-\delta L^{1-\zeta})$; the constant is $K=5$.
+\end{enumerate}
+Mathlib supplies \lean{mellinInv\us mellin\us eq}, \lean{Complex.integral\us boundary\us rect\us eq\us zero\us of\us differentiableOn}, \lean{Complex.borelCaratheodory}, the Hadamard three-lines theorem and \lean{EulerProduct.eulerProduct\us hasProd}.
+
+\section{The minor arcs: Proposition~9.1 from Lemma~A.1}\label{sec:min}
+
+Fix $k=|J|$ and an integer $n_A\ge1$, the number of auxiliary primes per interval. Let $V_i=\sum_{p\in\mathcal P_i}1/p$, $w_i(p)=1/(pV_i)$ and $V=\prod_{i\in J}V_i$. By the explicit Mertens theorem of PaperLib, $\log2-30/\lambda_i\le V_i\le\log2+30/\lambda_i$, so $1/3\le V_i\le1$ when $\lambda_i\ge100$ (\lean{Vi\us ge}, \lean{Vi\us le}).
+
+\subsection{Lemmas~9.3 and~9.4, and Corollary~10.1}
+\emph{Lemma~9.3} (\lean{lema93}). $S^{\rm prim}_{\rm min}$ differs from a dyadic sum $\sum_{e<E}(V^2\kappa/2^e)\,\mathrm{Pair}(2^e)$ over tuples of $n_A$ auxiliary primes in each active interval, with $\kappa=V^{-(n_A+1)}$, by at most $k(n_A\Omega m+n_A^2m)\lfloor4Y\rfloor^2B_b^2(W+W_{\rm maj})$, if $w_i(p)\le m$, every auxiliary product is $<2^E$, and $\omega(a_fa_gnn')\le\Omega$; this is Lichtman's Lemma~9.3, whose main step is \cite[(9.14)]{Li} (\lean{Maux\us le}).
+
+\emph{Lemma~9.4} (\lean{lema94}). Removing the bad states costs $\kappa\|\mathrm{Pair}-\mathrm{PairA}\|\le2B_b^2H_s(K_1+K_2\kappa\#\mathrm{Tup}\,\#\mathcal A_J/V)$, where $K_1$ is the total length of the bad intervals of $r$ (bounded by \cite[(9.17)]{Li}, \lean{cota\us 917}) and $K_2$ comes from Corollary~10.1.
+
+\emph{Corollary~10.1} (\lean{Cor101}, \lean{cor101\us de\us lemaA1}). Let $\mathcal C$ be the classes $g_0\in\mathrm{SL}_2(\mathbb Z/S\mathbb Z)$, $S=\prod_{p\in\mathrm{ps}}p$, whose first row lies on a prescribed line modulo each $p$. By the Chinese remainder theorem (Mathlib's \lean{ZMod.prodEquivPi}), $|\mathrm{SL}_2(\mathbb Z/S\mathbb Z)|=S\prod_p(p^2-1)$, $\#\mathcal C=S\prod_p(p-1)$, and $\#\mathcal C/|\mathrm{SL}_2(\mathbb Z/S\mathbb Z)|=\prod_p1/(p+1)$ (\lean{card\us SL\us Sps}, \lean{card\us classesC}, \lean{razao\us classes}). The count of primitive points with prescribed lines is $\sum_{g_0\in\mathcal C}N(g_0)$ (\lean{contaCor\us decomp}), so $\AU(C)$ with $C\ge0$ gives the corollary with main term $AB_0|I_1||I_2||I_3|\zeta(2)^{-1}\prod_p1/(p+1)$ and error $C\,AB_0(\prod_pp)^5\min(A,B_0)^{-1/100}$.
+
+\subsection{The trace}
+By H\"older's inequality in the $2R$-th power, each dyadic piece is controlled by the trace $T_R=\operatorname{tr}((GTG)^R)$ of the transfer operator restricted to good states (\lean{cota\us somaDiadica}):
+\[
+\Bigl\|\sum_{e<E}\frac{V^2\kappa}{2^e}\mathrm{Pair}(2^e)\Bigr\|\le\sum_{e<E}\frac{V^2}{2^e}\Bigl(\varepsilon(e)+\bigl(16B_b^2\,2^eYM(N+1)\bigr)^{1-\frac1{2R}}\bigl(17(2K_e+1)B_b^2\,\delta(e)\bigr)^{\frac1{2R}}\Bigr)
+\]
+whenever $\kappa\|\mathrm{Pair}(2^e)-\mathrm{PairA}(2^e)\|\le\varepsilon(e)$ and $\kappa T_R(2^e)\le\delta(e)$, with $K_e=\lceil512R\cdot18\cdot2^eY\rceil$. Together with Lemmas~9.3 and~9.4 this is \lean{prop91\us de\us lemaA1\us 96}: Proposition~9.1 in explicit form, with the bound $\kappa T_R(2^e)\le\delta(e)$ (Lichtman's Proposition~9.6) as the remaining hypothesis.
+
+\subsection{Section~11: walks with memory and the collision rank}
+\emph{Walks and histories} (\lean{traco\us momento}). $\kappa T_R=\sum_{v_0}\operatorname{Re}\mathrm{moment}(2R,v_0)$, a sum over base vectors of moments of walks whose states carry the pending pairs (prime, line); the bijection between walks and histories with memory needs the memory bound $B\ge2R|J|$, and in a history of nonzero weight the choice ``keep a prime iff it returns'' is canonical (\lean{Sh\us canon}, \lean{phi\us inj}, \lean{phi\us surj}).
+
+\emph{Average over the bases} (\lean{media\us bases}, \lean{h96\us reducao}). Replacing the true birth weights by their averages costs $\sum_{H}\|C_H\|\,\mathrm{cota}_H(H)$, where $H$ runs over the relative walks and $\mathrm{cota}_H$ comes from Corollary~10.1; thus $\kappa T_R\le\sum_{v\in\mathrm{base}}\|\mathrm{moment}_{\rm avg}(2R,v)\|+\kappa\sum_H\|C_H\|\mathrm{cota}_H(H)$. The sum over $H$ is bounded with the birth weights $1/(p+1)$ kept: each $H$ is encoded injectively by its cell and the determinants of consecutive vectors (\lean{codH\us inj}, \lean{soma\us CH\us pi}), and the paths are summed over states that remember the primes already departed (\lean{linha\us memoria}); this produces the factor $\bigl(513H_s\prod_i(1+2Rk/V_i)\bigr)^{2R}$ below.
+
+\emph{Collision rank} (\lean{cota\us colisao}, \lean{momento\us medio\us le}). If the signed norm of the average edge is at most $\rho$, its absolute variant at most $\rho_c$, and the rows with prescribed values are at most $R_{\rm cr}\Delta^{|A|}$, then for $2r_0\le N_s$ and $n=(N_s+1)k(n_A+1)$
+\[
+\|\mathrm{moment}_{\rm avg}\|\le\sum_{r<r_0}3n^{2r}\rho_c^{2r}\rho^{N_s-2r}+\sum_{r_0\le r\le n}3n^{2r}R_{\rm cr}^{N_s}\Delta^r,
+\]
+where $r$ is the collision rank of a history; at most $2r$ birth addresses and at most $2r$ edges are involved in collisions (\lean{card\us inv\us le}, \lean{card\us env\us le}). With $N_s=2R$ the first sum is $\sum_{r<r_0}3n^{2r}(\rho_c^2)^r(\rho^2)^{R-r}$.
+
+\emph{The edge norms} (\lean{hK\us explicita2}, \lean{norma\us limpa}). The average edge splits into a clean part, bounded by Parseval and a block estimate with a free truncation $N_t$ and a frequency cutoff $\Xi$ (\lean{H13Parseval}--\lean{H13ArestaLimpa}), and the linked part, a crude part minus a major part; in the crude part a returning prime admits at most two values of $d_l Z T_f$, which determines $(l,a)$ (\lean{no\us maximo\us dois}, \lean{nucleo\us cru}). Each side with a gain is paired with a side of size $O(1)$, as in \cite[(11.13)]{Li}. The result, for every $e$, is the explicit bound \lean{h96\us final}:
+\[
+\kappa T_R(2^e)\le\#\mathrm{base}\cdot\mathrm{cotaMom}+\mathrm{cotaV}\cdot(K'_e+1)\cdot\Bigl(513H_s\prod_{i\in J}\Bigl(1+\frac{2Rk}{V_i}\Bigr)\Bigr)^{2R},
+\]
+with $\mathrm{cotaMom}$ the right side of the collision bound with $\rho^2=\max(0,3(\rho_{\rm clean}+\rho_{\rm crude}+\rho_{\rm major}))$, and $\mathrm{cotaV}$ an explicit expression in the number of cells $K$, the products of the born primes, and the sizes of the families.
+
+\subsection{Assembly}
+With \lean{h96\us final} in each dyadic scale, \lean{prop91\us h96} is Proposition~9.1 with no hypothesis beyond $\AU(C_1)$ and the size conditions of the data. It remains to choose the parameters and to check that every error is $O(MN\,Y\,L^{-A})$.
+
+\emph{Scales} (\lean{escala\us de\us Smin}). $S^{\rm prim}_{\rm min}=0$ unless $e^{L^{\alpha}}/4<Y\le e^{2L^{\beta}}$, because $\eta(a_f/Y)=0$ otherwise.
+
+\emph{Parameters} (\lean{H13Regime}). With $jj=(1-2\beta)/4$, $\gamma_0=\beta/2+3/4$, $\delta'=\min(\delta,1)$:
+\begin{gather*}
+n_A=\lfloor L^{jj}\rfloor,\quad R=\lfloor L^{1/2}\rfloor,\quad r_0=\lfloor L^{(1-\alpha)/2}\rfloor,\quad B=2Rk,\quad N_t=\lceil Y/L^{A_0}\rceil,\quad \Xi=L^{A_0},\\
+\text{number of cells}=\lceil e^{\delta'L/200}\rceil,\quad P_{\min}=e^{L^{\alpha}},\quad \Lambda=L^{\alpha},\quad \Delta=3k\,e^{-L^{\alpha}},\quad G=e^{L^{\gamma_0}},
+\end{gather*}
+and, from the target exponent $A$ and the bound $L^C$ on $b$: $A_1=A+2C+3$, $k=\lceil(4A_1+9)/jj\rceil+1$, $A_0=2A_1+6$, $c_2=6A_0+k+1$; the constant of Definition~\ref{def:arcs} is $K=1$. The key relations are $\beta+jj<1/2$, the exponent of $R$ (the walk length dominates the auxiliary products), $\beta+1/2<\gamma_0<1$ (all large factors are $\le G$, and $G^7$ is beaten by $e^{-\delta'L/100}$), and $jj\cdot k\ge4A_1+9$ (the crude part is small).
+
+\emph{The scale estimate} (\lean{menores\us escala}). A Lean structure \lean{Regime} lists $34$ inequalities in $L$ (for instance $\rho^2\le L^{-(4A_1+8)}$ through the three edge parts, $\rho_c^2\le L^{c_2}$, $(2R(c_2+A_1)+2)\log L+\log4608\le r_0L^{\alpha}/2$, and the three final comparisons with $L^{-A}/3$). Under \lean{Regime} at $L=\log x$ and $\AU(C_1)$, for $Y$ in the range above,
+\[
+\|S^{\rm prim}_{\rm min}\|\le MN\,Y\,L^{-A}:
+\]
+the moment is bounded by \lean{cotaMomT\us L} ($256\,\mathrm{cotaMom}\le\frac23L^{-2RA_1}$), the cell term by \lean{tau\us le} ($\le\frac13L^{-2RA_1}$), H\"older's exponent $1/(2R)$ turns $L^{-2RA_1}$ into $L^{-A_1}$ (\lean{termoR\us le}), and the three parts of Proposition~9.1 are each at most $MN\,Y\,L^{-A}/3$ (\lean{parte\us T1}, \lean{parte\us T2}).
+
+\emph{The regime for large $L$} (\lean{ev\us Regime}). Each of the $34$ inequalities holds for all large $L$ (files \lean{H13RegimeA}--\lean{H13RegimeE}), by comparisons of the forms $cL^a\le L^b$ ($a<b$), $cL^ae^{-bL^{\gamma}}\le L^{-A}$, $c\log L\le L^{\gamma}$ and $c_1L^{\gamma'}+c_2L^{1/2}\log L+c_3\le L^{\gamma_0}$ ($\gamma'<\gamma_0$), proved from Mathlib's \lean{isLittleO\us rpow\us exp\us pos\us mul\us atTop} and \lean{isLittleO\us log\us rpow\us atTop}. With $x_0=\max(e^{L_0},e)$ this proves Theorem~\ref{thm:min} (\lean{menores\us de\us lemaA1}).
+
+\begin{remark}
+Three files of the folder contain bounds that were proved but are not used: \lean{H13H96Uniforme} bounds the birth weights $\pi_H$ by~$1$, and \lean{H13H96Explicita} and \lean{H13H96Dados} take the clean-edge truncation equal to $2R$. Their right sides are too large for the asymptotics; \lean{h96\us final} keeps the weights and a free truncation $N_t$.
+\end{remark}
+
+\section{The corollaries}\label{sec:cor}
+
+\lean{bilinear\us de\us GRH\us A1} combines \lean{maiores\us de\us GRH} (with $\eta_0$) and \lean{menores\us de\us lemaA1} (with $\eta_0$, using \lean{eta0\us particao}) in \lean{bilinear\us de\us arcos}. For $0<c<1/6$ and $\delta=(1/6-c)/2$ the triple $(c+\delta,\frac12-\delta,\frac34)$ satisfies $0<\alpha<\beta<1/2$ and $\beta<\zeta<1$; \lean{menores\us gemeos} gives $\lean{MenoresReduzida}\ (c+\delta)\ (\frac12-\delta)\ \frac34\ \eta_0$ from $\AU(C_1)$. The theorems \lean{gemeos\us de\us GRH} and \lean{assintotica\us de\us GRH} (file \texttt{H1GRHProp81.lean}) are the twin-prime corollaries of \cite{LB} with $\Hb$ replaced by $\GRH$ and this \lean{MenoresReduzida}; inserting \lean{menores\us gemeos} gives Corollary~\ref{cor:twins} (\lean{gemeos\us de\us GRH\us A1}, \lean{assintotica\us de\us GRH\us A1}).
+
+\section{Formal verification}\label{sec:lean}
+
+The toolchain is Lean~4 \texttt{v4.36.0} \cite{dMU21} with Mathlib \cite{mathlib} (commit \texttt{fc4f59e}) and PaperLib \cite{DM} (commit \texttt{73c76b4}).
+
+\begin{center}\small
+\begin{tabular}{@{}lrrr>{\raggedright\arraybackslash}p{7.2cm}@{}}
+\toprule
+Part of \texttt{h1\_lichtman} & Files & Lines & Theorems & Content\\
+\midrule
+Stage 1.1 & 10 & $3\,306$ & 105 & Section~\ref{sec:six}: decomposition, Lemma~6.2, Lemma~9.2, \lean{bilinear\us de\us arcos}\\
+Stage 1.2 & 32 & $7\,056$ & 229 & Proposition~8.2 from Proposition~8.1\\
+GRH & 9 & $3\,373$ & 132 & Proposition~8.1 from $\GRH$\\
+Stage 1.3 & 110 & $32\,755$ & 965 & Proposition~9.1 from $\AU(C_1)$ (Section~\ref{sec:min})\\
+Corollaries & 1 & 66 & 4 & Theorem~\ref{thm:H1}, Corollary~\ref{cor:twins}\\
+\midrule
+Total & 162 & $46\,556$ & $1\,435$ & namespace \texttt{H1Lichtman}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+All $197$ files ($162$ here, $35$ of \cite{LB}) were compiled from scratch in one run, in the order computed from their \texttt{import} lines, each with return code~$0$ (\texttt{compila\_tudo.sh}, \texttt{compila\_tudo.log}). The log has $668$ outputs of \texttt{\#print axioms}, each reporting exactly \texttt{[propext, Classical.choice, Quot.sound]}; the sources contain no \texttt{sorry} and no \texttt{axiom} declaration. $\GRH$, \lean{LemaA1}, \lean{EHLonga} and \lean{BVMoebius} are Lean propositions that appear as explicit hypotheses; they are not axioms. A helper lemma of the stage~1.2 file \texttt{H1ArcoA.lean} was renamed \lean{intInd\us contA}, because a lemma of the same name occurs in \texttt{H13Parseval.lean} and the two chains are imported together in \texttt{H1GRHA1.lean}.
+
+{\sloppy Library theorems used, besides those listed in \cite[Section~4]{LB}:
+\begin{itemize}
+\item PaperLib: \lean{dirichletPoly\us mean\us value\us bound} and \lean{dirichletPoly\us discrete\us mean\us value\us bound} (mean values of Dirichlet polynomials), \lean{norm\us sum\us Ioc\us stdExp\us le\us kusminLandau} (Kusmin--Landau), \lean{norm\us sum\us Ioc\us floor\us stdExp\us le\us kth\us deriv} (van der Corput);
+\item Mathlib: the results of complex analysis listed in Section~\ref{sec:maj}, \lean{ZMod.prodEquivPi}, \lean{Real.smoothTransition}, \lean{isLittleO\us rpow\us exp\us pos\us mul\us atTop}, \lean{isLittleO\us log\us rpow\us atTop}.
+\end{itemize}
+\par}
+
+To reproduce, in a Lake project with the toolchain above, build \texttt{+PaperLib.\allowbreak NumberTheory.\allowbreak LSeries.\allowbreak MoebiusDirichlet} once and run \texttt{LAKE\_PROJECT=<project> bash compila\_tudo.sh}; with \texttt{DRY=1} the script only prints the import order.
+
+\section{What is proved and what is assumed}\label{sec:status}
+
+\begin{center}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.1cm}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}p{5.4cm}@{}}
+\toprule
+Statement & Hypotheses & Lean theorem\\
+\midrule
+Decomposition of Section~\ref{sec:six} & none & \lean{decomposicao}\\
+Proposition~8.1 & $\GRH$, $0<\zeta<1$ & \lean{prop81\us de\us GRH}\\
+Proposition~8.2 & \lean{Prop81 $\zeta$} & \lean{maiores\us de\us prop81}\\
+Proposition~9.1, form (9.4) & $\AU(C_1)$, $0<\alpha<\beta<\frac12$, $\beta<\zeta$ & \lean{menores\us de\us lemaA1}\\
+$\Hb(\alpha,\beta,\zeta)$ & the two arc estimates & \lean{bilinear\us de\us arcos}\\
+$\Hb(\alpha,\beta,\zeta)$ & $\GRH$, $\AU(C_1)$, $0<\alpha<\beta<\frac12$, $\beta<\zeta<1$ & \lean{bilinear\us de\us GRH\us A1}\\
+Corollary~\ref{cor:twins} & $\EHL(c)$, $\GRH$, $\AU(C_1)$, $\Hm$, $0<c<\frac16$ & \lean{gemeos\us de\us GRH\us A1}, \lean{assintotica\us de\us GRH\us A1}\\
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{@{}p{2.2cm}>{\raggedright\arraybackslash}p{12.9cm}@{}}
+\toprule
+Hypothesis & Status and source\\
+\midrule
+$\GRH$ & Open. Lean statement of \cite{OAImath}; no proof of it is compiled here.\\
+$\EHL(c)$ & Conjecture (Bombieri--Vinogradov in the class $-2$ at level $x\exp(-(\log x)^c/2)$); see \cite[Section~2.1]{LB}.\\
+$\AU(C_1)$ & \cite[Lemma~A.1]{LWW}, a preprint not yet refereed; the version of \cite[Lemma~3.3]{OAI} with an explicit error term for every squarefree modulus. The match with \lean{LemaA1} is a reading of the source.\\
+$\Hm$ & \cite[Lemma~5.4]{Li}, which \cite{Li} derives from \cite[Proposition~3]{MV18}; see \cite[Section~2.3]{LB}.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The Lean propositions \lean{Prop81}, \lean{MaioresArcos}, \lean{MenoresReduzida}, \lean{BilinearLichtman} and \lean{LemaA1} are the author's formal versions of statements of \cite{Li} and \cite{LWW}; their match with the sources is a reading and is not formalized. \cite{Li} and \cite{LWW} have not been refereed.
+
+\section{Use of an AI assistant}\label{sec:ai}
+
+The Lean files and the text of this note were written with the AI assistant Claude (Anthropic), in sessions directed by the author, between December~13 and~14, 2026. The Lean kernel checked every proof, with the toolchain and log of Section~\ref{sec:lean}. The identification of the hypotheses and of the Lean propositions with their sources (Section~\ref{sec:status}) was made by reading the sources and is not formalized. The author is responsible for the content.
+
+\begin{thebibliography}{99}
+
+\bibitem{dMU21} L.~de~Moura and S.~Ullrich, \emph{The Lean~4 theorem prover and programming language}, in: Automated Deduction -- CADE~28, Lecture Notes in Comput.\ Sci.\ \textbf{12699}, Springer, 2021, 625--635.
+
+\bibitem{DM} Google DeepMind, \emph{formal-papers} (Lean library PaperLib), \url{https://github.com/google-deepmind/formal-papers}, commit \texttt{73c76b4} (tag \texttt{v4.36.0}).
+
+\bibitem{Li} J.~D.~Lichtman, \emph{Improved bounds for the binary Chowla conjecture}, arXiv:2611.28392 (2026); cited from the version downloaded on November~29, 2026.
+
+\bibitem{LWW} G.~L\"u, Z.~Wang and J.~Wu, \emph{On the Hardy--Littlewood--Chowla conjecture}, arXiv:2610.20242v1 (2026).
+
+\bibitem{mathlib} The mathlib Community, \emph{The Lean mathematical library}, in: Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP~2020), 367--381; \url{https://github.com/leanprover-community/mathlib4}, commit \texttt{fc4f59e}.
+
+\bibitem{MSTT} K.~Matom\"aki, X.~Shao, T.~Tao and J.~Ter\"av\"ainen, \emph{Higher uniformity of arithmetic functions in short intervals I. All intervals}, Forum Math.\ Pi \textbf{11} (2023), Paper No.~e29.
+
+\bibitem{MV18} M.~R.~Murty and A.~Vatwani, \emph{A remark on a conjecture of Chowla}, J.\ Ramanujan Math.\ Soc.\ \textbf{33} (2018), no.~2, 111--123.
+
+\bibitem{OAI} OpenAI, \emph{The Poisson--Dirichlet law for prime predecessors}, OpenAI Math Release preprint, version of September~24, 2026.
+
+\bibitem{OAImath} OpenAI, \emph{math} (Lean repository), \url{https://github.com/openai/math}; statement \lean{OAI.\allowbreak NumberTheory.\allowbreak GRH.\allowbreak generalized\us riemann\us hypothesis}.
+
+\medskip
+\noindent\emph{Records of the author} (Zenodo).
+
+\bibitem{LB} L.~Arzeno, \emph{The Leak Bound for the Twin-Prime Sum in Lean~4, Assuming Lichtman's Bilinear Estimate at Shift~$2$ and Bombieri--Vinogradov for~$\mu$, with Twin Primes under a Long Elliott--Halberstam Hypothesis}, v1.1.0, 2026-12-13, \href{https://doi.org/10.5281/zenodo.25150768}{doi:10.5281/zenodo.25150768}.
+
+\bibitem{P11} L.~Arzeno, \emph{Filtered $2$-Selmer Rigidity and Structural Parity Obstructions in $n\equiv1\pmod8$, Weakly Rough Root-Number Equidistribution via Lichtman, and One-Loop Schur Non-Renormalization of the Twin-Prime Dirac Operator}, v2.2, 2026-12-03, \href{https://doi.org/10.5281/zenodo.24781316}{doi:10.5281/zenodo.24781316}.
+
+\end{thebibliography}
+
+\end{document}

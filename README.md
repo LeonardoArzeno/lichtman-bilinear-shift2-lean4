@@ -2,7 +2,8 @@
 
 **Author:** Leonardo Arzeno ([ORCID: 0009-0006-0536-4673](https://orcid.org/0009-0006-0536-4673))
 
-Lean 4 sources, version 1.0.0, December 14, 2026.
+Version 1.1.0, December 14, 2026: the Lean 4 sources (unchanged since version 1.0.0) and the
+preprint that describes them, in `paper/`.
 
 **Zenodo:** [10.5281/zenodo.25206946](https://doi.org/10.5281/zenodo.25206946) (version 1.0.0; all versions [10.5281/zenodo.25206945](https://doi.org/10.5281/zenodo.25206945)). The record holds
 `README.md` and a zip that is `git archive` of commit [`260adcb6bb9e`](https://github.com/LeonardoArzeno/lichtman-bilinear-shift2-lean4/tree/260adcb6bb9e37b30859e2a9d97b5730008cf850)
@@ -19,6 +20,14 @@ This development continues
 hypothesis. Here `BilinearLichtman` is derived in Lean from two hypotheses: the generalized Riemann
 hypothesis for primitive Dirichlet characters, and Lemma A.1 of Lü–Wang–Wu. The derivation follows
 Sections 6–11 of J. D. Lichtman, arXiv:2611.28392, at shift 2.
+
+## Changes in version 1.1.0
+
+- Added the preprint `paper/Lichtman_Bilinear_Shift2_Lean4.pdf` (10 pages) and its LaTeX source
+  `paper/Lichtman_Bilinear_Shift2_Lean4.tex`. It states the theorems, follows the proof through
+  Lichtman's Sections 6–11 at shift 2, and lists which steps are Lean theorems and which are
+  hypotheses.
+- The Lean files, `compila_tudo.sh` and `compila_tudo.log` are unchanged.
 
 ## What is proved
 
@@ -90,6 +99,7 @@ Both arXiv preprints are not refereed.
 
 ## Contents
 
+- `paper/`: the preprint (PDF and LaTeX source; compile with `pdflatex` twice).
 - `h1_lichtman/`: 162 Lean files, 46,556 lines, 1,435 theorems, namespace `H1Lichtman`.
   - Section 6 and Lemma 9.2 of Lichtman at shift 2 (`H1Final.lean` and the files it imports).
   - Proposition 8.2 from Proposition 8.1 (`H1Maiores*.lean` and the files they import), and
