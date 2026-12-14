@@ -4,6 +4,15 @@
 
 Lean 4 sources, version 1.0.0, December 14, 2026.
 
+**Zenodo:** [10.5281/zenodo.25206946](https://doi.org/10.5281/zenodo.25206946) (version 1.0.0; all versions [10.5281/zenodo.25206945](https://doi.org/10.5281/zenodo.25206945)). The record holds
+`README.md` and a zip that is `git archive` of commit [`260adcb6bb9e`](https://github.com/LeonardoArzeno/lichtman-bilinear-shift2-lean4/tree/260adcb6bb9e37b30859e2a9d97b5730008cf850)
+of this repository.
+
+| Zenodo file | Size (bytes) | md5 |
+| --- | --- | --- |
+| `Lean4_sources_h1_lichtman_v1.0.0.zip` | 912919 | `7a953761cea40c7ef478ae99ba3dadc5` |
+| `README.md` | 7961 | `1725c5699c3b36e5159d66c579460106` |
+
 This development continues
 [The Leak Bound for the Twin-Prime Sum in Lean 4](https://doi.org/10.5281/zenodo.25150768)
 (version 1.1.0), where the bilinear estimate `BilinearLichtman` (hypothesis H1) was an explicit
