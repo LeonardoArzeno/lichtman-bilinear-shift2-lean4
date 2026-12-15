@@ -2,8 +2,11 @@
 # Compile every Lean file of eh_longa/, cota_vazamento/ and h1_lichtman/ from scratch, in import
 # order, into a fresh module directory, and write one log line per file (rc, time, axioms).
 #
-# Usage (from a Lake project with Lean v4.36.0, Mathlib fc4f59e and PaperLib 73c76b4, where
-# `+PaperLib.NumberTheory.LSeries.MoebiusDirichlet` has been built once):
+# Usage (from a Lake project with Lean v4.36.0, Mathlib fc4f59e and PaperLib 73c76b4, where the
+# PaperLib modules imported by the files have been built once, e.g. with
+#   for m in $(grep -h '^import PaperLib' */*.lean | tr -d '\r' | awk '{print $2}' | sort -u);
+#     do lake build +$m; done
+# run from the Lake project with the repository path in place of */*.lean):
 #   LAKE_PROJECT=~/my_lake_project bash compila_tudo.sh [output_dir]
 # Defaults: LAKE_PROJECT=~/gemeos_paperlib, output_dir=~/build_h1_lichtman.
 set -u

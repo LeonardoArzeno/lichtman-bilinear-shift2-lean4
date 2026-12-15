@@ -1,0 +1,67 @@
+== HA1Hiperbole.lean
+'H1Lichtman.a1_expansao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.hipTorc_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m15.091s
+rc=0
+HA1Hiperbole: a1_expansao (expansao de Fourier da hiperbole para conjuntos finitos), hipTorc_cota (contagem x*y = w mod q com y = y0 mod s, s | q; erro Etorc via Estermann/PaperLib); rc 0.
+== HA1Mudanca.lean
+'H1Lichtman.mudanca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.contaA1_soma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.fibra_pares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.fibra_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m12.867s
+rc=0
+HA1Mudanca: mudanca (troca de variaveis mod S2), contaA1_soma, fibra_pares (fibra sobre u = pares (c,v) na hiperbole mod u*S1), fibra_cota (cota por u via hipTorc_cota); rc 0.
+== HA1Principal.lean
+'H1Lichtman.kappa_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.card_SL_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.nUnid_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cauda_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m6.571s
+rc=0
+HA1Principal: kappa_prod (kappa_S * prod(1-1/p^2) = 6/pi^2), card_SL_kappa, nUnid_eq (nUnid = u*rho_S(u)), cauda_kappa, soma_rho (soma de rho_S sobre u = u0 mod S); rc 0.
+== HA1Caso1.lean
+'H1Lichtman.fator_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.etorc_unif' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.fibra_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.card_SL_kappa_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.caso1' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m19.218s
+rc=0
+HA1Caso1: fator_le, etorc_unif, fibra_rho, card_SL_kappa_gen, caso1 (Lema A.1 de LWW para 2 <= A <= B0, constante Ccaso1); rc 0.
+== HA1Principal.lean
+'H1Lichtman.kappa_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.card_SL_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.nUnid_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.cauda_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m6.645s
+rc=0
+== HA1Caso1.lean
+'H1Lichtman.fator_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.etorc_unif' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.fibra_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.card_SL_kappa_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.caso1' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m19.090s
+rc=0
+HA1Principal recompilado (renomeado conta_classe -> conta_classe_mod: o nome colidia com H13Vetores.conta_classe no fecho de H2Final); HA1Caso1 recompilado sem mudanca no fonte.
+== HA1Involucao.lean
+'H1Lichtman.inv_congrA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_le_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.conta_ge_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.caso2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.lemaA1_provado' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m8.279s
+rc=0
+HA1Involucao: gTil, inv_cA, inv_dA, inv_congrA, inv_razao, conta_le_inv, conta_ge_inv, caso2, lemaA1_provado : LemaA1 Cfin (LEMA A.1 DE LWW PROVADO); rc 0.
+== HA1Final.lean
+'H1Lichtman.cor101_provado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.menores_provado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bilinear_provado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gemeos_de_EH_BV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.assintotica_de_EH_BV' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.169s
+rc=0
+HA1Final: cor101_provado, menores_provado, bilinear_provado (H1 sem hipoteses), gemeos_de_EH_BV (EHLonga + BVMoebius => gemeos), assintotica_de_EH_BV; rc 0. LEMA A.1 DE LWW FECHADO.

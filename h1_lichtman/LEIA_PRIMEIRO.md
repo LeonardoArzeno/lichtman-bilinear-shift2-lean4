@@ -431,3 +431,80 @@ importadas juntas (em `H1GRHA1`). A matemática não mudou.
 
 `../compila_tudo.sh` calcula a ordem de importação dos 197 arquivos (eh_longa, cota_vazamento,
 h1_lichtman) e compila tudo do zero num diretório novo; o registro é `../compila_tudo.log`.
+
+## Etapa 2 (14/12/2026): a GRH sai da cadeia
+
+Pedido: "contine com a etapa 2" (rota de Vinogradov–Korobov). Registro: `compila_h2.log`.
+
+* Teorema final: `gemeos_de_A1` (H2Final): para 0 < c < 1/6, `EHLonga c`, `LemaA1 C₁` (C₁ ≥ 0) e
+  `BVMoebius` implicam que para todo M há primo p ≥ M com p + 2 primo; `assintotica_de_A1` dá
+  Σ_{n≤N} Λ(n)Λ(n+2) = 𝔖N + o(N); `bilinear_de_A1` dá H1 só a partir do Lema A.1 (2/3 < ζ < 1).
+* Caminho: a Prop. 8.1 sai da entrada analítica `EntradaZf` (H2Ret, H2Soma, H2Entrada); a entrada sai
+  das alturas pequenas (região clássica com Siegel, PaperLib: H2Pequenas, H2PequenasL) e das alturas
+  grandes (`RegiaoVKAlta`: H2Grandes, H2VK); `RegiaoVKAlta` é provada em H2Richert, H2Blocos,
+  H2ZeroFreeQ, H2Bolas, H2RegiaoQ, H2Disco, H2InversaQ, H2Final a partir das somas de caracteres de
+  Vinogradov–Korobov e da maquinaria de Blaschke da PaperLib (google-deepmind/formal-papers 73c76b4).
+* Módulos da PaperLib usados (compilar uma vez com `lake build +...`): MoebiusAsymptotics.SiegelWalfisz,
+  LSeries.ZetaReciprocalBound, LFunctions.RichertStripBound, LFunctions.PostnikovBounds,
+  LFunctions.PostnikovLargeN, LFunctions.DirichletBlaschke, LFunctions.KorobovZeroFree.
+* Código copiado da PaperLib (Apache-2.0), com a origem no cabeçalho: H2Richert (seções 2–4 de
+  RichertStripBound), H2ZeroFreeQ, H2Bolas e H2RegiaoQ (adaptações de DirichletZeroFree).
+* Hipóteses que restam: `EHLonga c` (conjectura), `LemaA1 C₁` (Lü–Wang–Wu, preprint), `BVMoebius`
+  (Murty–Vatwani).
+
+## Lema A.1 de Lü–Wang–Wu provado (14/12/2026)
+
+Pedido: "podemos tentar formalizar o lema A.1?" — "o Lema A.1 de Lü–Wang–Wu"; "continue até
+terminar". Registro: `compila_a1.log`.
+
+* Teorema: `lemaA1_provado : LemaA1 Cfin` (HA1Involucao), com o enunciado de `H13LemaA1.lean`.
+* Corolários (HA1Final), todos sem a hipótese `LemaA1`:
+  - `cor101_provado` (Corolário 10.1 de Lichtman) e `menores_provado` (Proposição 9.1, forma (9.4));
+  - `bilinear_provado`: H1 (`BilinearLichtman α β ζ`) para 0 < α < β < 1/2, β < ζ < 1, 2/3 < ζ;
+  - `gemeos_de_EH_BV`: `EHLonga c` e `BVMoebius` (0 < c < 1/6) implicam infinitos primos gêmeos;
+  - `assintotica_de_EH_BV`: Σ_{n≤N} Λ(n)Λ(n+2) = 𝔖N + o(N) sob as mesmas hipóteses.
+* Caminho:
+  - HA1Hiperbole: contagem torcida na hipérbole x·y ≡ w (mod q) com y ≡ y₀ (mod s), pela expansão
+    em somas de Kloosterman e pela cota de Estermann da PaperLib;
+  - HA1Mudanca: para u fixo, a fibra de `contaA1` é essa contagem com módulo u·mdc(u, S);
+  - HA1Principal: κ_S·∏(1 − p⁻²) = 6/π², nUnid = u·ρ_S(u), a soma de ρ_S(u) na progressão;
+  - HA1Caso1: o caso A ≤ B₀;
+  - HA1Involucao: a involução g ↦ g̃ dá o caso B₀ < A.
+* Módulos da PaperLib usados (compilar uma vez com `lake build +...`):
+  NumberTheory.Farey.ModularHyperbola (que traz Kloosterman.CompositeBound) e
+  NumberTheory.ArithmeticFunction.HyperbolaMethod.
+* Código copiado da PaperLib (Apache-2.0), com a origem no cabeçalho: a expansão de Fourier e a soma
+  com √mdc (HA1Hiperbole), `tsum_inv_desloc_le` (HA1Principal).
+* `conta_classe` de HA1Principal foi renomeado `conta_classe_mod`: o nome colidia com o de H13Vetores.
+* Números: 6 arquivos HA1*, 3039 linhas, 84 teoremas, todos rc 0, axiomas padrão, sem sorry.
+* Hipóteses que restam na cadeia dos gêmeos: `EHLonga c` (conjectura) e `BVMoebius` (Murty–Vatwani).
+
+## BVMoebius provado: Bombieri–Vinogradov para μ com peso τ₄ (15/12/2026)
+
+Pedido: "BVMoebius é teorema de Murty–Vatwani (Prop. 3), mas não está formalizado aqui. faça".
+Registro: `compila_bv.log`. Namespace `BVMu` (os corolários ficam em `H1Lichtman`).
+
+* Teorema: `bvMoebius_provado : CotaDoVazamento.BVMoebius` (HBVFinal), com o enunciado de
+  `cota_vazamento/VazamentoTipoIBase.lean`: resíduos a(q) quaisquer (não só coprimos), cortes
+  t(q) ≤ Y, peso τ₄(q), Q ≤ √Y/(ln Y)^B.
+* Corolários (HBVGemeos), só com a hipótese `EHLonga c` (0 < c < 1/6):
+  - `gemeos_de_EH`: infinitos primos gêmeos;
+  - `assintotica_de_EH`: Σ_{n≤N} Λ(n)Λ(n+2) = 𝔖N + o(N).
+* Caminho:
+  - HBVBase: Ts s χ y = Σ_{n≤y, (n,s)=1} μ(n)χ(n); a coprimalidade por Möbius; Pólya–Vinogradov com
+    o fator τ(s); o desdobramento Ts = Σ_{a s-liso} χ(a)·M_χ(y/a); Rankin #{a ≤ N s-liso} ≤ √N·4^{ω(s)};
+  - HBVTipoII: o Tipo II de Vaughan por Perron + grande crivo, com coeficientes gerais α, β
+    (cópia adaptada de PaperLib Sieve/TypeIIPerron);
+  - HBVGrande: identidade de Vaughan para μ (PaperLib MoebiusAsymptotics/ExpSum), o Tipo I com τ(s),
+    o teorema dos condutores grandes;
+  - HBVPequeno: Siegel–Walfisz para μ (PaperLib) + desdobramento + Rankin para condutores
+    d ≤ (log x)^{2A+20};
+  - HBVReducao: resíduo qualquer a ↦ e = mdc(a, q), ortogonalidade módulo q/e, caráter primitivo;
+  - HBVSoma: a soma em q reindexada por q = e·r·j (e = mdc, r = condutor);
+  - HBVSemPeso: `bv_sem_peso` (BV para μ sem peso, resíduo qualquer);
+  - HBVFinal: o peso τ₄ por Cauchy–Schwarz (τ₄ ≤ τ³, Σ τ^k/q ≤ H^{2^k}).
+* Módulo da PaperLib compilado nesta etapa: NumberTheory.MoebiusAsymptotics.ExpSum (22 s).
+* Opções locais: `maxHeartbeats 1000000` em dois teoremas de HBVGrande (a cópia do teorema da PaperLib
+  com o contexto maior) e `maxRecDepth 8000` num lema aritmético de HBVFinal (o linter estourava).
+* Números: 9 arquivos HBV*, 3633 linhas, 91 teoremas e lemas, todos rc 0, axiomas padrão, sem sorry.
+* Hipótese que resta na cadeia dos gêmeos: `EHLonga c` (conjectura).

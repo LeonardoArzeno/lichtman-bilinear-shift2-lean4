@@ -1,0 +1,117 @@
+# Etapa 2 (14/12/2026, "contine com a etapa 2"): tirar a GRH da Proposicao 8.1.
+# Cada bloco: arquivo, linhas #print axioms, tempo, rc, resumo.
+== H2Ret.lean
+'H1Lichtman.soma_suave_le_ret' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m16.941s
+rc=0
+H2Ret: soma_suave_le_ret (contorno com holomorfia so em Re s > 1 e no retangulo [sigma0, 2] x [-T, T]); 1a compilacao rc 0.
+== H2Soma.lean
+'H1Lichtman.differentiableOn_Zf_um' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.soma_aspera_le_ret' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m18.549s
+rc=0
+H2Soma: differentiableOn_Zf_um (Zf holomorfa em Re s > 1, sem hipotese), Mr, soma_aspera_le_ret (soma aspera com a entrada analitica so no retangulo deslocado); 1a compilacao rc 0.
+== H2Entrada.lean
+'H1Lichtman.prop81_de_entrada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.maiores_de_entrada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bilinear_de_entrada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gemeos_de_entrada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.assintotica_de_entrada' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m6.190s
+rc=0
+H2Entrada: EntradaZf (1/L holomorfa e polinomial em log x no retangulo do contorno), Mr_le, prop81_de_entrada (EntradaZf zeta => Prop81 zeta, 0<zeta<1), corolarios maiores/bilinear/gemeos/assintotica_de_entrada; 1a compilacao rc 0.
+== H2A1.lean
+'H1Lichtman.bilinear_de_entrada_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gemeos_de_entrada_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.assintotica_de_entrada_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.233s
+rc=0
+H2A1: bilinear/gemeos/assintotica_de_entrada_A1 (EntradaZf + Lema A.1 de LWW [+ EHLonga + BVMoebius]); 2a compilacao rc 0 (1a: menores_gemeos fica em H1GRHA1).
+== H2Pequenas.lean
+'H1Lichtman.differentiableOn_Zf_de' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.zeta_regiao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.siegel_regiao' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.437s
+rc=0
+H2Pequenas: differentiableOn_Zf_de, Zf_um_um, zeta_regiao (PaperLib, regiao classica de zeta), siegel_regiao (PaperLib, regiao classica + Siegel, modulo geral); 1a compilacao rc 0.
+== H2PequenasL.lean
+'H1Lichtman.pequenas' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m8.444s
+rc=0
+H2PequenasL: pequenas (alturas |Im s| <= exp(c1 (log x)^zeta): L(s,psi) /= 0 e |Zf| <= C1 log x, q <= (log x)^B, 0<zeta<1) + contas auxiliares; 3a compilacao rc 0 (1a: 5H -> 6H; 2a: contas em lemas pequenos).
+== H2Grandes.lean
+'H1Lichtman.alturas_grandes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.largura_vk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.pot_u_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.modulo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m6.613s
+rc=0
+H2Grandes: RegiaoVKAlta (hipotese: regiao de Vinogradov-Korobov + cota de 1/L em alturas grandes), largura_vk, pot_u_le, modulo_le, alturas_grandes (2/3<zeta<1); rc 0 (correcoes: rw final; nome grandes ja existia).
+== H2VK.lean
+'H1Lichtman.entrada_de_VK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bilinear_de_VK_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gemeos_de_VK_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.assintotica_de_VK_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.029s
+rc=0
+H2VK: altura_retangulo, entrada_de_VK (RegiaoVKAlta => EntradaZf zeta, 2/3<zeta<1), bilinear/gemeos/assintotica_de_VK_A1 (EHLonga + RegiaoVKAlta + Lema A.1 + BVMoebius => gemeos); 2a compilacao rc 0. Sub-etapa 2.2 fechada.
+== H2Richert.lean
+'DirichletCharacter.norm_LFunction_le_richert_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m13.374s
+rc=0
+H2Richert: DirichletCharacter.norm_LFunction_le_richert_q (cota de Richert para modulo q geral dada a cota de blocos; secoes 2-4 copiadas da PaperLib RichertStripBound, Apache-2.0, modulo p^gamma -> q); 2a compilacao rc 0.
+== H2Blocos.lean
+'H1Lichtman.bloco_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.condicoes_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.faixa1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.faixa2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.faixa3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.blocos_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m8.283s
+rc=0
+H2Blocos: blocos_q (cota de blocos de Postnikov-Korobov para q <= (log|t|)^B, |t| grande: faixa1 trivial, faixa2 VK da PaperLib, faixa3 Weyl por residuos da PaperLib) + auxiliares; rc 0 apos 4 correcoes.
+== H2ZeroFreeQ.lean
+'H1Lichtman.neg_re_logDeriv_trivChar_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirichletCharacter.zero_free_of_params_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m8.517s
+rc=0
+H2ZeroFreeQ: fator_euler, neg_re_logDeriv_trivChar_le (carater principal mod q contra zeta), DirichletCharacter.zero_free_of_params_q (3-4-1 + Blaschke para modulo q geral; adaptado de PaperLib DirichletZeroFree, Apache-2.0); rc 0 (correcao: nome com Sigma).
+== H2Bolas.lean
+'H1Lichtman.richert_q_alto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bola_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bola_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.753s
+rc=0
+H2Bolas: richert_q_alto (Richert para modulo q geral em alturas grandes, sem hipotese), bola_q, bola_zeta (cotas de L e zeta nas bolas); rc 0 (correcao: H0 >= 16).
+== H2RegiaoQ.lean
+'H1Lichtman.soma_fatores_le_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.le_bola_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.regiao_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m56.502s
+rc=0
+H2RegiaoQ: soma_fatores_le_log, le_bola_const, regiao_q (REGIAO LIVRE DE ZEROS DE VINOGRADOV-KOROBOV para modulo q geral, q <= (log|t|)^B', |t| grande, sem hipotese); rc 0 apos 3 correcoes (rw exp_log, nome com Sigma, set_option antes do docstring).
+== H2Disco.lean
+'H1Lichtman.inv_disco' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.lamVK_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.lamVK_desloc' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.421s
+rc=0
+H2Disco: inv_disco (1/F num disco sem zeros via Borel-Caratheodory: e^16 U^9 V^5), lamVK, lamVK_mono, lamVK_pos, lamVK_desloc; 1a compilacao rc 0.
+== H2InversaQ.lean
+'H1Lichtman.exp_exp_um_lt_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.pot_expo_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.lamVK_le_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.w_pot_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.inversa_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m57.428s
+rc=0
+H2InversaQ: inversa_q (chi /= 1 mod q, q <= (log|t|)^B', |t| grande, regiao 1 - c/lambda(|t|) <= Re s <= 2: L /= 0 e |1/L| <= (log|t|)^15, sem hipotese) + auxiliares; rc 0 apos 2 rodadas de correcoes.
+== H2Final.lean
+'H1Lichtman.inversa_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.regiao_vk_alta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.bilinear_de_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.gemeos_de_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.assintotica_de_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m54.926s
+rc=0
+H2Final: inversa_zeta, regiao_vk_alta (RegiaoVKAlta PROVADA), bilinear_de_A1, gemeos_de_A1 (EHLonga + Lema A.1 + BVMoebius => gemeos, SEM GRH), assintotica_de_A1; rc 0 (correcao: set -> obtain). ETAPA 2 FECHADA.

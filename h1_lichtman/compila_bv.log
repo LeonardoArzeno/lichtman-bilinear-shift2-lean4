@@ -1,0 +1,65 @@
+# Registro de compilação de BVMoebius (Bombieri–Vinogradov para μ com peso τ₄), 15/12/2026.
+# Cada arquivo é compilado como módulo (comp.sh -m) no WSL, projeto ~/gemeos_paperlib.
+== HBVBase.lean
+'BVMu.norm_sum_fT_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.Ts_desdobra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.card_lisos_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.four_pow_le_card_divisors_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.496s
+rc=0
+HBVBase (de T164): torção cop, Ts, Möbius da coprimalidade, PV com τ(s), desdobramento pelos s-lisos, Rankin. rc 0.
+== HBVTipoII.lean
+'BVMu.norm_typeII_block_le_perron' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.sum_dyadic_shell_typeII_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m14.645s
+rc=0
+HBVTipoII (de T165): Tipo II por Perron + grande crivo com coeficientes gerais α, β (cópia adaptada da PaperLib TypeIIPerron). rc 0.
+== HBVGrande.lean
+'BVMu.norm_Ts_sub_typeII_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.exists_large_conductor_Ts_sup_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m24.171s
+rc=0
+HBVGrande (de T166): Tipo I de Vaughan para μ com torção e teorema dos condutores grandes. rc 0.
+== HBVPequeno.lean
+'BVMu.exists_sw_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.Ts_small_pt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.exists_small_conductor_Ts_sup_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m5.932s
+rc=0
+HBVPequeno (de T167): Siegel–Walfisz para μχ primitivo, cota pontual e teorema dos condutores pequenos. rc 0.
+== HBVReducao.lean
+'BVMu.sum_divisors_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.sum_hyperbola_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.prog_le_chars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.sum_Ts_prim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.prog_le_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.560s
+rc=0
+HBVReducao (de T168): resíduo qualquer -> caracteres primitivos (prog_le_chars, prog_le_prim), reindexações. rc 0.
+== HBVSoma.lean
+'BVMu.prog_le_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.exists_Scond_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.sum_V_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.sum_prog_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m3.274s
+rc=0
+HBVSoma (de T169): cota pontual por q (prog_le_G), condutores juntos (exists_Scond_le), reindexação q = e r j (sum_prog_le). rc 0.
+== HBVSemPeso.lean
+'BVMu.cond_ej' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.bv_grande' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.bv_sem_peso' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m7.882s
+rc=0
+HBVSemPeso (de T170): bv_sem_peso = Bombieri-Vinogradov para mu, residuo qualquer, sem peso. rc 0.
+== HBVFinal.lean
+'BVMu.sum_tau_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BVMu.bvMoebius_provado' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.467s
+rc=0
+HBVFinal (de T171): peso tau4 por Cauchy-Schwarz; bvMoebius_provado : CotaDoVazamento.BVMoebius. rc 0.
+== HBVGemeos.lean
+'H1Lichtman.gemeos_de_EH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Lichtman.assintotica_de_EH' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	0m4.530s
+rc=0
+HBVGemeos (de T172): gemeos_de_EH e assintotica_de_EH, so com EHLonga. rc 0. BVMOEBIUS FECHADO: 9 arquivos HBV*.
