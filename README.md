@@ -9,12 +9,15 @@ version of the preprint, in `paper/`.
 
 | Version | DOI | Files |
 | --- | --- | --- |
-| 2.0.0 | added after publication | the preprint version 2 (PDF and LaTeX source) and a zip that is `git archive` of the commit of version 2.0.0 |
+| 2.0.0 | [10.5281/zenodo.25238439](https://doi.org/10.5281/zenodo.25238439) | the preprint version 2, PDF and LaTeX source, and a zip that is `git archive` of commit [`c00c659dea10`](https://github.com/LeonardoArzeno/lichtman-bilinear-shift2-lean4/tree/c00c659dea10ac865473190d50afb78f09834397) of this repository |
 | 1.1.0 | [10.5281/zenodo.25208020](https://doi.org/10.5281/zenodo.25208020) | the preprint, PDF and LaTeX source (the files of `paper/` at commit [`cecb2299c147`](https://github.com/LeonardoArzeno/lichtman-bilinear-shift2-lean4/tree/cecb2299c1478f3652d548fcd6632acddca9aadb)), and the zip of version 1.0.0 |
 | 1.0.0 | [10.5281/zenodo.25206946](https://doi.org/10.5281/zenodo.25206946) | `README.md` and a zip that is `git archive` of commit [`260adcb6bb9e`](https://github.com/LeonardoArzeno/lichtman-bilinear-shift2-lean4/tree/260adcb6bb9e37b30859e2a9d97b5730008cf850) of this repository |
 
 | Zenodo file | Size (bytes) | md5 | Versions |
 | --- | --- | --- | --- |
+| `Lichtman_Bilinear_Shift2_Lean4_v2.pdf` | 679087 | `2123e1785183e587a688f650cf25022f` | 2.0.0 |
+| `Lichtman_Bilinear_Shift2_Lean4_v2.tex` | 38768 | `3762f03c582af9c2010ff7ed06c774b1` | 2.0.0 |
+| `Lean4_sources_h1_lichtman_v2.0.0.zip` | 2312714 | `ad5af2846bcbd5ca2dc9808ed162a85d` | 2.0.0 |
 | `Lichtman_Bilinear_Shift2_Lean4.pdf` | 653183 | `8ab3307f341588a79b32f234e060ddd0` | 1.1.0 |
 | `Lichtman_Bilinear_Shift2_Lean4.tex` | 37991 | `adc254b36e53d9d9299964fb46534751` | 1.1.0 |
 | `Lean4_sources_h1_lichtman_v1.0.0.zip` | 912919 | `7a953761cea40c7ef478ae99ba3dadc5` | 1.0.0 and 1.1.0 |
